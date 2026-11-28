@@ -77,20 +77,20 @@
           "value": "confession"
         },
         {
+          "average_view_percentage": 21.61,
+          "dimension": "category",
+          "evidence_median_views": 11.0,
+          "mature_sample": 34,
+          "sample_size": 41,
+          "value": "family"
+        },
+        {
           "average_view_percentage": 20.18,
           "dimension": "hook_type",
           "evidence_median_views": 11.0,
           "mature_sample": 19,
           "sample_size": 26,
           "value": "discovery"
-        },
-        {
-          "average_view_percentage": 21.61,
-          "dimension": "category",
-          "evidence_median_views": 10.0,
-          "mature_sample": 34,
-          "sample_size": 41,
-          "value": "family"
         },
         {
           "average_view_percentage": 5.92,
@@ -145,7 +145,7 @@
       ]
     },
     "data_freshness": {
-      "latest_realtime_snapshot": "2026-11-28T11:30:34Z",
+      "latest_realtime_snapshot": "2026-11-28T17:30:32Z",
       "videos_analyzed": 141
     },
     "distribution_signals": {
@@ -179,14 +179,14 @@
         }
       ]
     },
-    "generated_at": "2026-11-28T11:30:34Z",
+    "generated_at": "2026-11-28T17:30:32Z",
     "learning": {
       "analytics_weight": "normal",
       "checkpoint_samples": {
-        "24h": 136,
+        "24h": 138,
         "2h": 84,
-        "6h": 138,
-        "72h": 128,
+        "6h": 139,
+        "72h": 129,
         "7d": 111
       },
       "minimum_pattern_sample": 12,
