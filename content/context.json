@@ -113,7 +113,7 @@
         {
           "average_view_percentage": 0.0,
           "dimension": "category",
-          "evidence_median_views": 1.0,
+          "evidence_median_views": 2.0,
           "mature_sample": 8,
           "sample_size": 15,
           "value": "workplace"
@@ -145,7 +145,7 @@
       ]
     },
     "data_freshness": {
-      "latest_realtime_snapshot": "2026-11-29T11:30:35Z",
+      "latest_realtime_snapshot": "2026-11-29T17:30:33Z",
       "videos_analyzed": 146
     },
     "distribution_signals": {
@@ -179,21 +179,22 @@
         }
       ]
     },
-    "generated_at": "2026-11-29T11:30:35Z",
+    "generated_at": "2026-11-29T17:30:33Z",
     "learning": {
       "analytics_weight": "normal",
       "checkpoint_samples": {
-        "24h": 141,
+        "24h": 143,
         "2h": 87,
-        "6h": 143,
-        "72h": 133,
+        "6h": 144,
+        "72h": 134,
         "7d": 116
       },
       "minimum_pattern_sample": 12,
       "stage": "established"
     },
     "warnings": [
-      "Optional retention returned empty curves for 24 due checkpoints; will retry"
+      "Optional retention returned empty curves for 23 due checkpoints; will retry",
+      "Optional retention unavailable for 1 due checkpoints (HTTPError); will retry"
     ]
   },
   "background_categories": [
