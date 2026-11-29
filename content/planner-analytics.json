@@ -15,20 +15,20 @@
     ],
     "dominant_traffic_sources": [
       {
-        "engaged_view_rate_percentage": 38.06,
-        "engaged_views": 872,
-        "estimated_minutes_watched": 455,
+        "engaged_view_rate_percentage": 38.05,
+        "engaged_views": 871,
+        "estimated_minutes_watched": 453,
         "insightTrafficSourceType": "SHORTS",
-        "view_share_percentage": 60.02,
-        "views": 2291
+        "view_share_percentage": 60.17,
+        "views": 2289
       },
       {
-        "engaged_view_rate_percentage": 16.17,
-        "engaged_views": 237,
-        "estimated_minutes_watched": 81,
+        "engaged_view_rate_percentage": 16.08,
+        "engaged_views": 234,
+        "estimated_minutes_watched": 80,
         "insightTrafficSourceType": "YT_SEARCH",
-        "view_share_percentage": 38.41,
-        "views": 1466
+        "view_share_percentage": 38.25,
+        "views": 1455
       },
       {
         "engaged_view_rate_percentage": 42.86,
@@ -62,7 +62,7 @@
       {
         "average_view_percentage": 26.44,
         "dimension": "category",
-        "evidence_median_views": 15.0,
+        "evidence_median_views": 12.5,
         "mature_sample": 27,
         "sample_size": 33,
         "value": "wedding"
@@ -88,7 +88,7 @@
         "dimension": "category",
         "evidence_median_views": 10.0,
         "mature_sample": 34,
-        "sample_size": 41,
+        "sample_size": 42,
         "value": "family"
       },
       {
@@ -102,7 +102,7 @@
       {
         "average_view_percentage": 12.5,
         "dimension": "story_tone",
-        "evidence_median_views": 9.0,
+        "evidence_median_views": 8.0,
         "mature_sample": 15,
         "sample_size": 17,
         "value": "dramatic_comedy"
@@ -144,8 +144,8 @@
     ]
   },
   "data_freshness": {
-    "latest_realtime_snapshot": "2026-11-28T23:30:33Z",
-    "videos_analyzed": 143
+    "latest_realtime_snapshot": "2026-11-29T05:30:33Z",
+    "videos_analyzed": 144
   },
   "distribution_signals": {
     "strong_publish_windows_sgt": [
@@ -156,7 +156,7 @@
       },
       {
         "evidence_median_views": 6.0,
-        "sample_size": 58,
+        "sample_size": 59,
         "window": "12-15"
       },
       {
@@ -178,15 +178,15 @@
       }
     ]
   },
-  "generated_at": "2026-11-28T23:30:33Z",
+  "generated_at": "2026-11-29T05:30:33Z",
   "learning": {
     "analytics_weight": "normal",
     "checkpoint_samples": {
-      "24h": 139,
-      "2h": 85,
-      "6h": 140,
+      "24h": 141,
+      "2h": 86,
+      "6h": 141,
       "72h": 131,
-      "7d": 113
+      "7d": 114
     },
     "minimum_pattern_sample": 12,
     "stage": "established"
