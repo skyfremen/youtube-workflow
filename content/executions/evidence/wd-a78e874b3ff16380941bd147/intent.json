@@ -1,0 +1,53 @@
+{
+  "content_id": "wd-a78e874b3ff16380941bd147",
+  "created_at": "2026-12-03T12:14:57.942908Z",
+  "evidence_version": 2,
+  "execution_id": "ex-fcbc4c07e57f383145038948",
+  "expected_channel_id": "UCvrq2m9G4yrwPfL_X-QPzMA",
+  "item_blob_sha": "c3ba77e0f6e5ac9b5c811b2762623e2ab7f8550d",
+  "record_type": "intent",
+  "request_blob_sha": "a747e63795e9bbb8903ca6d64e5d4f6c8c2a338b",
+  "request_id": "rq-06f7def371ac84d176a4c970",
+  "request_path": "content/requests/rq-06f7def371ac84d176a4c970.json",
+  "request_source_sha": "f832f40fa7b8acae347344c2fad04813e6cad78e",
+  "upload_body": {
+    "snippet": {
+      "categoryId": "24",
+      "description": "I fired my employee for eating food I'd told her to throw away. She'd paid for a staff meal I hadn't given her time to eat.\n\n#WackyDramas #Shorts #RestaurantWork #StaffMeal #FoodWaste #UnfairDismissal #MissedBreak #KitchenAssistant #EmployerRegret #PaidMeal",
+      "tags": [
+        "wd-id-b6be2adecd166ade23c2",
+        "wacky dramas",
+        "shorts",
+        "restaurant work",
+        "staff meal",
+        "food waste",
+        "unfair dismissal",
+        "missed break",
+        "kitchen assistant",
+        "employer regret",
+        "paid meal",
+        "WackyDramas",
+        "RestaurantWork",
+        "StaffMeal",
+        "FoodWaste",
+        "UnfairDismissal",
+        "MissedBreak",
+        "KitchenAssistant",
+        "EmployerRegret",
+        "PaidMeal"
+      ],
+      "title": "I Fired Her for Taking the Leftovers"
+    },
+    "status": {
+      "privacyStatus": "private",
+      "publishAt": "2026-12-24T04:00:00Z",
+      "selfDeclaredMadeForKids": false
+    }
+  },
+  "workflow": {
+    "code_commit_sha": "7bef7a5d44d1da19585649509f6c84b3c2d75344",
+    "name": "Production",
+    "run_attempt": "1",
+    "run_id": "47102943189"
+  }
+}
