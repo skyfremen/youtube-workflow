@@ -61,11 +61,11 @@
       "soft_evidence_only": true,
       "supported_patterns": [
         {
-          "average_view_percentage": 22.41,
+          "average_view_percentage": 25.38,
           "dimension": "category",
           "evidence_median_views": 15.0,
           "mature_sample": 28,
-          "sample_size": 33,
+          "sample_size": 32,
           "value": "wedding"
         },
         {
@@ -77,19 +77,11 @@
           "value": "discovery"
         },
         {
-          "average_view_percentage": 20.46,
-          "dimension": "category",
-          "evidence_median_views": 9.0,
-          "mature_sample": 35,
-          "sample_size": 43,
-          "value": "family"
-        },
-        {
           "average_view_percentage": 12.48,
           "dimension": "hook_type",
           "evidence_median_views": 8.0,
           "mature_sample": 14,
-          "sample_size": 17,
+          "sample_size": 18,
           "value": "confession"
         },
         {
@@ -101,10 +93,18 @@
           "value": "dramatic_comedy"
         },
         {
-          "average_view_percentage": 13.16,
+          "average_view_percentage": 20.46,
+          "dimension": "category",
+          "evidence_median_views": 7.5,
+          "mature_sample": 35,
+          "sample_size": 43,
+          "value": "family"
+        },
+        {
+          "average_view_percentage": 5.92,
           "dimension": "hook_type",
           "evidence_median_views": 6.0,
-          "mature_sample": 20,
+          "mature_sample": 21,
           "sample_size": 26,
           "value": "money_stakes"
         }
@@ -115,53 +115,53 @@
           "dimension": "category",
           "evidence_median_views": 2.0,
           "mature_sample": 13,
-          "sample_size": 21,
+          "sample_size": 22,
           "value": "workplace"
         },
         {
-          "average_view_percentage": 7.39,
+          "average_view_percentage": 8.75,
           "dimension": "hook_type",
-          "evidence_median_views": 4.0,
-          "mature_sample": 24,
+          "evidence_median_views": 5.0,
+          "mature_sample": 23,
           "sample_size": 26,
           "value": "social_exposure"
         },
         {
-          "average_view_percentage": 9.62,
+          "average_view_percentage": 9.2,
           "dimension": "hook_type",
-          "evidence_median_views": 4.0,
-          "mature_sample": 34,
-          "sample_size": 44,
+          "evidence_median_views": 5.0,
+          "mature_sample": 33,
+          "sample_size": 43,
           "value": "contradiction"
         },
         {
           "average_view_percentage": 10.93,
           "dimension": "story_tone",
-          "evidence_median_views": 5.0,
+          "evidence_median_views": 5.5,
           "mature_sample": 47,
-          "sample_size": 69,
+          "sample_size": 70,
           "value": "natural"
         }
       ]
     },
     "data_freshness": {
-      "latest_realtime_snapshot": "2026-12-03T05:30:36Z",
+      "latest_realtime_snapshot": "2026-12-03T11:30:38Z",
       "videos_analyzed": 148
     },
     "distribution_signals": {
       "strong_publish_windows_sgt": [
         {
-          "evidence_median_views": 5.0,
+          "evidence_median_views": 5.5,
           "sample_size": 60,
           "window": "12-15"
         },
         {
-          "evidence_median_views": 4.5,
+          "evidence_median_views": 5.0,
           "sample_size": 29,
           "window": "00-03"
         },
         {
-          "evidence_median_views": 4.5,
+          "evidence_median_views": 4.0,
           "sample_size": 29,
           "window": "04-07"
         }
@@ -173,17 +173,17 @@
           "window": "16-19"
         },
         {
-          "evidence_median_views": 4.5,
+          "evidence_median_views": 4.0,
           "sample_size": 29,
           "window": "04-07"
         }
       ]
     },
-    "generated_at": "2026-12-03T05:30:36Z",
+    "generated_at": "2026-12-03T11:30:38Z",
     "learning": {
       "analytics_weight": "normal",
       "checkpoint_samples": {
-        "24h": 145,
+        "24h": 143,
         "2h": 88,
         "6h": 145,
         "72h": 135,
