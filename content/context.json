@@ -75,14 +75,14 @@
           "dimension": "category",
           "evidence_median_views": 12.5,
           "mature_sample": 27,
-          "sample_size": 32,
+          "sample_size": 33,
           "value": "wedding"
         },
         {
-          "average_view_percentage": 30.0,
+          "average_view_percentage": 25.09,
           "dimension": "hook_type",
-          "evidence_median_views": 11.0,
-          "mature_sample": 23,
+          "evidence_median_views": 9.5,
+          "mature_sample": 24,
           "sample_size": 29,
           "value": "discovery"
         },
@@ -95,11 +95,11 @@
           "value": "confession"
         },
         {
-          "average_view_percentage": 20.68,
+          "average_view_percentage": 18.44,
           "dimension": "category",
-          "evidence_median_views": 7.5,
+          "evidence_median_views": 7.0,
           "mature_sample": 36,
-          "sample_size": 44,
+          "sample_size": 43,
           "value": "family"
         },
         {
@@ -111,11 +111,11 @@
           "value": "dramatic_comedy"
         },
         {
-          "average_view_percentage": 4.33,
+          "average_view_percentage": 2.73,
           "dimension": "hook_type",
-          "evidence_median_views": 6.0,
-          "mature_sample": 20,
-          "sample_size": 25,
+          "evidence_median_views": 5.5,
+          "mature_sample": 19,
+          "sample_size": 24,
           "value": "money_stakes"
         }
       ],
@@ -129,6 +129,14 @@
           "value": "workplace"
         },
         {
+          "average_view_percentage": 8.93,
+          "dimension": "story_tone",
+          "evidence_median_views": 4.0,
+          "mature_sample": 49,
+          "sample_size": 72,
+          "value": "natural"
+        },
+        {
           "average_view_percentage": 6.03,
           "dimension": "hook_type",
           "evidence_median_views": 4.0,
@@ -137,25 +145,17 @@
           "value": "social_exposure"
         },
         {
-          "average_view_percentage": 9.62,
+          "average_view_percentage": 9.2,
           "dimension": "hook_type",
           "evidence_median_views": 4.0,
-          "mature_sample": 34,
-          "sample_size": 45,
+          "mature_sample": 33,
+          "sample_size": 46,
           "value": "contradiction"
-        },
-        {
-          "average_view_percentage": 10.05,
-          "dimension": "story_tone",
-          "evidence_median_views": 4.5,
-          "mature_sample": 49,
-          "sample_size": 72,
-          "value": "natural"
         }
       ]
     },
     "data_freshness": {
-      "latest_realtime_snapshot": "2026-12-04T05:30:32Z",
+      "latest_realtime_snapshot": "2026-12-04T11:30:34Z",
       "videos_analyzed": 148
     },
     "distribution_signals": {
@@ -166,12 +166,12 @@
           "window": "12-15"
         },
         {
-          "evidence_median_views": 4.5,
+          "evidence_median_views": 4.0,
           "sample_size": 29,
           "window": "00-03"
         },
         {
-          "evidence_median_views": 3.5,
+          "evidence_median_views": 3.0,
           "sample_size": 29,
           "window": "04-07"
         }
@@ -183,17 +183,17 @@
           "window": "16-19"
         },
         {
-          "evidence_median_views": 3.5,
+          "evidence_median_views": 3.0,
           "sample_size": 29,
           "window": "04-07"
         }
       ]
     },
-    "generated_at": "2026-12-04T05:30:32Z",
+    "generated_at": "2026-12-04T11:30:34Z",
     "learning": {
       "analytics_weight": "normal",
       "checkpoint_samples": {
-        "24h": 145,
+        "24h": 143,
         "2h": 88,
         "6h": 145,
         "72h": 135,
@@ -203,7 +203,9 @@
       "stage": "established"
     },
     "warnings": [
-      "Optional retention returned empty curves for 24 due checkpoints; will retry"
+      "Optional Reporting reports for 173aa8f3-8d0a-4e4f-8029-b0e6bbdcab67 unavailable: HTTPError",
+      "Optional retention returned empty curves for 23 due checkpoints; will retry",
+      "Optional retention unavailable for 1 due checkpoints (HTTPError); will retry"
     ]
   },
   "background_categories": [
