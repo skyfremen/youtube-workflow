@@ -129,14 +129,6 @@
           "value": "workplace"
         },
         {
-          "average_view_percentage": 8.93,
-          "dimension": "story_tone",
-          "evidence_median_views": 4.0,
-          "mature_sample": 49,
-          "sample_size": 72,
-          "value": "natural"
-        },
-        {
           "average_view_percentage": 6.03,
           "dimension": "hook_type",
           "evidence_median_views": 4.0,
@@ -151,11 +143,19 @@
           "mature_sample": 33,
           "sample_size": 46,
           "value": "contradiction"
+        },
+        {
+          "average_view_percentage": 10.93,
+          "dimension": "trend_lane",
+          "evidence_median_views": 5.0,
+          "mature_sample": 117,
+          "sample_size": 148,
+          "value": "evergreen"
         }
       ]
     },
     "data_freshness": {
-      "latest_realtime_snapshot": "2026-12-04T11:30:34Z",
+      "latest_realtime_snapshot": "2026-12-04T17:30:37Z",
       "videos_analyzed": 148
     },
     "distribution_signals": {
@@ -189,23 +189,21 @@
         }
       ]
     },
-    "generated_at": "2026-12-04T11:30:34Z",
+    "generated_at": "2026-12-04T17:30:37Z",
     "learning": {
       "analytics_weight": "normal",
       "checkpoint_samples": {
-        "24h": 143,
+        "24h": 145,
         "2h": 88,
-        "6h": 145,
-        "72h": 135,
+        "6h": 146,
+        "72h": 136,
         "7d": 118
       },
       "minimum_pattern_sample": 12,
       "stage": "established"
     },
     "warnings": [
-      "Optional Reporting reports for 173aa8f3-8d0a-4e4f-8029-b0e6bbdcab67 unavailable: HTTPError",
-      "Optional retention returned empty curves for 23 due checkpoints; will retry",
-      "Optional retention unavailable for 1 due checkpoints (HTTPError); will retry"
+      "Optional retention returned empty curves for 24 due checkpoints; will retry"
     ]
   },
   "background_categories": [
