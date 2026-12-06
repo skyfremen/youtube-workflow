@@ -174,7 +174,7 @@
     ]
   },
   "data_freshness": {
-    "latest_realtime_snapshot": "2026-12-06T11:30:30Z",
+    "latest_realtime_snapshot": "2026-12-06T17:30:31Z",
     "videos_analyzed": 148
   },
   "distribution_signals": {
@@ -208,21 +208,20 @@
       }
     ]
   },
-  "generated_at": "2026-12-06T11:30:30Z",
+  "generated_at": "2026-12-06T17:30:31Z",
   "learning": {
     "analytics_weight": "normal",
     "checkpoint_samples": {
-      "24h": 143,
+      "24h": 145,
       "2h": 88,
-      "6h": 145,
-      "72h": 135,
+      "6h": 146,
+      "72h": 136,
       "7d": 118
     },
     "minimum_pattern_sample": 12,
     "stage": "established"
   },
   "warnings": [
-    "Optional Reporting reports for d9e045fc-b6eb-41cf-b11e-523f8940a4dd unavailable: HTTPError",
     "Optional retention returned empty curves for 24 due checkpoints; will retry"
   ]
 }
