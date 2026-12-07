@@ -125,14 +125,14 @@
       "median_views_24h": 3.0,
       "median_views_2h": 0.0,
       "median_views_6h": 1.0,
-      "median_views_72h": 5.5,
+      "median_views_72h": 6.0,
       "median_views_7d": 6.0,
-      "sample_24h": 40,
-      "sample_2h": 20,
-      "sample_6h": 40,
-      "sample_72h": 38,
+      "sample_24h": 41,
+      "sample_2h": 21,
+      "sample_6h": 41,
+      "sample_72h": 39,
       "sample_7d": 35,
-      "sample_size": 41
+      "sample_size": 43
     },
     "finance": {
       "mature_engaged_sample": 1,
@@ -219,34 +219,34 @@
       "median_subscribers_gained": 0.0,
       "median_views_24h": 2.0,
       "median_views_2h": 0.0,
-      "median_views_6h": 2.0,
-      "median_views_72h": 1.0,
-      "median_views_7d": 1.0,
-      "sample_24h": 5,
+      "median_views_6h": 2.5,
+      "median_views_72h": 2.0,
+      "median_views_7d": 2.0,
+      "sample_24h": 4,
       "sample_2h": 3,
-      "sample_6h": 5,
-      "sample_72h": 5,
-      "sample_7d": 5,
-      "sample_size": 5
+      "sample_6h": 4,
+      "sample_72h": 4,
+      "sample_7d": 4,
+      "sample_size": 4
     },
     "relationship": {
       "mature_engaged_sample": 9,
       "mature_sample": 9,
-      "median_average_view_percentage": 11.34,
+      "median_average_view_percentage": 17.17,
       "median_engaged_views_per_view_percentage": 7.58,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
-      "median_views_24h": 1.0,
+      "median_views_24h": 0.5,
       "median_views_2h": 0.0,
       "median_views_6h": 0.0,
-      "median_views_72h": 4.0,
-      "median_views_7d": 4.5,
-      "sample_24h": 11,
-      "sample_2h": 10,
-      "sample_6h": 11,
-      "sample_72h": 11,
-      "sample_7d": 8,
-      "sample_size": 11
+      "median_views_72h": 3.0,
+      "median_views_7d": 3.0,
+      "sample_24h": 10,
+      "sample_2h": 9,
+      "sample_6h": 10,
+      "sample_72h": 10,
+      "sample_7d": 7,
+      "sample_size": 10
     },
     "sports": {
       "mature_engaged_sample": 0,
@@ -287,8 +287,8 @@
       "sample_size": 3
     },
     "wedding": {
-      "mature_engaged_sample": 27,
-      "mature_sample": 27,
+      "mature_engaged_sample": 29,
+      "mature_sample": 29,
       "median_average_view_percentage": 12.31,
       "median_engaged_views_per_view_percentage": 15.79,
       "median_shares": 0.0,
@@ -306,8 +306,8 @@
       "sample_size": 31
     },
     "workplace": {
-      "mature_engaged_sample": 16,
-      "mature_sample": 16,
+      "mature_engaged_sample": 17,
+      "mature_sample": 17,
       "median_average_view_percentage": 0.0,
       "median_engaged_views_per_view_percentage": 0.0,
       "median_shares": 0.0,
@@ -320,8 +320,8 @@
       "sample_24h": 25,
       "sample_2h": 14,
       "sample_6h": 26,
-      "sample_72h": 22,
-      "sample_7d": 17,
+      "sample_72h": 23,
+      "sample_7d": 19,
       "sample_size": 26
     }
   },
@@ -329,17 +329,17 @@
     "sample_rows": 1,
     "top": [
       {
-        "average_view_duration": 15,
-        "average_view_percentage": 30.48,
+        "average_view_duration": 16,
+        "average_view_percentage": 31.33,
         "creatorContentType": "shorts",
-        "engaged_view_rate_percentage": 21.2,
-        "engaged_views": 588,
-        "estimated_minutes_watched": 202,
+        "engaged_view_rate_percentage": 21.64,
+        "engaged_views": 623,
+        "estimated_minutes_watched": 217,
         "view_share_percentage": 100.0,
-        "views": 2774
+        "views": 2879
       }
     ],
-    "views_total": 2774
+    "views_total": 2879
   },
   "demographics_analysis": {
     "sample_rows": 0,
@@ -352,57 +352,57 @@
     "top": [
       {
         "deviceType": "MOBILE",
-        "engaged_view_rate_percentage": 15.86,
-        "engaged_views": 294,
-        "estimated_minutes_watched": 112,
+        "engaged_view_rate_percentage": 16.19,
+        "engaged_views": 311,
+        "estimated_minutes_watched": 121,
         "operatingSystem": "ANDROID",
-        "view_share_percentage": 67.15,
-        "views": 1854
+        "view_share_percentage": 67.03,
+        "views": 1921
       },
       {
         "deviceType": "MOBILE",
-        "engaged_view_rate_percentage": 32.83,
-        "engaged_views": 152,
-        "estimated_minutes_watched": 42,
+        "engaged_view_rate_percentage": 33.4,
+        "engaged_views": 162,
+        "estimated_minutes_watched": 46,
         "operatingSystem": "IOS",
-        "view_share_percentage": 16.77,
-        "views": 463
+        "view_share_percentage": 16.92,
+        "views": 485
       },
       {
         "deviceType": "DESKTOP",
-        "engaged_view_rate_percentage": 20.61,
-        "engaged_views": 34,
+        "engaged_view_rate_percentage": 20.71,
+        "engaged_views": 35,
         "estimated_minutes_watched": 14,
         "operatingSystem": "WINDOWS",
-        "view_share_percentage": 5.98,
-        "views": 165
+        "view_share_percentage": 5.9,
+        "views": 169
       },
       {
         "deviceType": "TABLET",
-        "engaged_view_rate_percentage": 28.71,
-        "engaged_views": 29,
-        "estimated_minutes_watched": 8,
+        "engaged_view_rate_percentage": 30.56,
+        "engaged_views": 33,
+        "estimated_minutes_watched": 10,
         "operatingSystem": "ANDROID",
-        "view_share_percentage": 3.66,
-        "views": 101
+        "view_share_percentage": 3.77,
+        "views": 108
       },
       {
         "deviceType": "TABLET",
-        "engaged_view_rate_percentage": 39.77,
-        "engaged_views": 35,
-        "estimated_minutes_watched": 12,
+        "engaged_view_rate_percentage": 40.22,
+        "engaged_views": 37,
+        "estimated_minutes_watched": 13,
         "operatingSystem": "IOS",
-        "view_share_percentage": 3.19,
-        "views": 88
+        "view_share_percentage": 3.21,
+        "views": 92
       },
       {
         "deviceType": "DESKTOP",
-        "engaged_view_rate_percentage": 27.08,
-        "engaged_views": 13,
-        "estimated_minutes_watched": 2,
+        "engaged_view_rate_percentage": 28.57,
+        "engaged_views": 14,
+        "estimated_minutes_watched": 3,
         "operatingSystem": "MACINTOSH",
-        "view_share_percentage": 1.74,
-        "views": 48
+        "view_share_percentage": 1.71,
+        "views": 49
       },
       {
         "deviceType": "TV",
@@ -410,7 +410,7 @@
         "engaged_views": 5,
         "estimated_minutes_watched": 2,
         "operatingSystem": "ANDROID",
-        "view_share_percentage": 0.36,
+        "view_share_percentage": 0.35,
         "views": 10
       },
       {
@@ -419,7 +419,7 @@
         "engaged_views": 4,
         "estimated_minutes_watched": 0,
         "operatingSystem": "SMART_TV",
-        "view_share_percentage": 0.29,
+        "view_share_percentage": 0.28,
         "views": 8
       },
       {
@@ -428,7 +428,7 @@
         "engaged_views": 7,
         "estimated_minutes_watched": 2,
         "operatingSystem": "ROKUOS",
-        "view_share_percentage": 0.29,
+        "view_share_percentage": 0.28,
         "views": 8
       },
       {
@@ -437,7 +437,7 @@
         "engaged_views": 4,
         "estimated_minutes_watched": 0,
         "operatingSystem": "WEBOS",
-        "view_share_percentage": 0.22,
+        "view_share_percentage": 0.21,
         "views": 6
       },
       {
@@ -446,7 +446,7 @@
         "engaged_views": 2,
         "estimated_minutes_watched": 0,
         "operatingSystem": "AMAZON_FIREOS",
-        "view_share_percentage": 0.18,
+        "view_share_percentage": 0.17,
         "views": 5
       },
       {
@@ -455,7 +455,7 @@
         "engaged_views": 2,
         "estimated_minutes_watched": 0,
         "operatingSystem": "CHROME_OS",
-        "view_share_percentage": 0.11,
+        "view_share_percentage": 0.1,
         "views": 3
       },
       {
@@ -464,7 +464,7 @@
         "engaged_views": 1,
         "estimated_minutes_watched": 0,
         "operatingSystem": "NINTENDO_SWITCH",
-        "view_share_percentage": 0.04,
+        "view_share_percentage": 0.03,
         "views": 1
       },
       {
@@ -473,31 +473,31 @@
         "engaged_views": 1,
         "estimated_minutes_watched": 0,
         "operatingSystem": "VIDAA",
-        "view_share_percentage": 0.04,
+        "view_share_percentage": 0.03,
         "views": 1
       }
     ],
-    "views_total": 2761
+    "views_total": 2866
   },
   "duration_performance": {
     "45_54": {
-      "mature_engaged_sample": 96,
-      "mature_sample": 96,
-      "median_average_view_percentage": 10.7,
-      "median_engaged_views_per_view_percentage": 13.39,
+      "mature_engaged_sample": 99,
+      "mature_sample": 99,
+      "median_average_view_percentage": 11.33,
+      "median_engaged_views_per_view_percentage": 12.5,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
       "median_views_24h": 2.0,
       "median_views_2h": 0.0,
       "median_views_6h": 0.0,
       "median_views_72h": 3.0,
-      "median_views_7d": 5.0,
+      "median_views_7d": 4.0,
       "sample_24h": 119,
       "sample_2h": 71,
       "sample_6h": 119,
-      "sample_72h": 113,
-      "sample_7d": 95,
-      "sample_size": 121
+      "sample_72h": 114,
+      "sample_7d": 96,
+      "sample_size": 122
     },
     "55_64": {
       "mature_engaged_sample": 17,
@@ -511,12 +511,12 @@
       "median_views_6h": 0.0,
       "median_views_72h": 2.0,
       "median_views_7d": 3.0,
-      "sample_24h": 21,
+      "sample_24h": 20,
       "sample_2h": 13,
-      "sample_6h": 21,
-      "sample_72h": 21,
-      "sample_7d": 21,
-      "sample_size": 21
+      "sample_6h": 20,
+      "sample_72h": 20,
+      "sample_7d": 20,
+      "sample_size": 20
     },
     "under_45": {
       "mature_engaged_sample": 2,
@@ -538,19 +538,19 @@
       "sample_size": 6
     }
   },
-  "generated_at": "2026-12-07T17:30:35Z",
+  "generated_at": "2026-12-07T23:30:34Z",
   "geography_analysis": {
     "sample_rows": 4,
     "top": [
       {
-        "average_view_duration": 16,
-        "average_view_percentage": 31.58,
+        "average_view_duration": 17,
+        "average_view_percentage": 33.74,
         "country": "US",
-        "engaged_view_rate_percentage": 43.12,
-        "engaged_views": 138,
-        "estimated_minutes_watched": 42,
-        "view_share_percentage": 60.49,
-        "views": 320
+        "engaged_view_rate_percentage": 43.22,
+        "engaged_views": 153,
+        "estimated_minutes_watched": 49,
+        "view_share_percentage": 62.88,
+        "views": 354
       },
       {
         "average_view_duration": 13,
@@ -559,7 +559,7 @@
         "engaged_view_rate_percentage": 28.69,
         "engaged_views": 35,
         "estimated_minutes_watched": 10,
-        "view_share_percentage": 23.06,
+        "view_share_percentage": 21.67,
         "views": 122
       },
       {
@@ -569,7 +569,7 @@
         "engaged_view_rate_percentage": 34.38,
         "engaged_views": 22,
         "estimated_minutes_watched": 6,
-        "view_share_percentage": 12.1,
+        "view_share_percentage": 11.37,
         "views": 64
       },
       {
@@ -579,11 +579,11 @@
         "engaged_view_rate_percentage": 43.48,
         "engaged_views": 10,
         "estimated_minutes_watched": 2,
-        "view_share_percentage": 4.35,
+        "view_share_percentage": 4.09,
         "views": 23
       }
     ],
-    "views_total": 529
+    "views_total": 563
   },
   "hook_type_performance": {
     "accusation": {
@@ -606,67 +606,67 @@
       "sample_size": 7
     },
     "confession": {
-      "mature_engaged_sample": 18,
-      "mature_sample": 18,
-      "median_average_view_percentage": 11.68,
-      "median_engaged_views_per_view_percentage": 17.43,
+      "mature_engaged_sample": 19,
+      "mature_sample": 19,
+      "median_average_view_percentage": 12.46,
+      "median_engaged_views_per_view_percentage": 18.18,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
       "median_views_24h": 1.0,
       "median_views_2h": 0.0,
       "median_views_6h": 1.0,
-      "median_views_72h": 5.0,
+      "median_views_72h": 5.5,
       "median_views_7d": 4.0,
-      "sample_24h": 22,
+      "sample_24h": 23,
       "sample_2h": 17,
       "sample_6h": 23,
-      "sample_72h": 19,
+      "sample_72h": 20,
       "sample_7d": 15,
       "sample_size": 23
     },
     "contradiction": {
-      "mature_engaged_sample": 35,
-      "mature_sample": 36,
-      "median_average_view_percentage": 11.62,
+      "mature_engaged_sample": 37,
+      "mature_sample": 38,
+      "median_average_view_percentage": 12.69,
       "median_engaged_views_per_view_percentage": 14.29,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
-      "median_views_24h": 1.0,
+      "median_views_24h": 1.5,
       "median_views_2h": 0.0,
       "median_views_6h": 0.0,
       "median_views_72h": 3.0,
-      "median_views_7d": 4.5,
-      "sample_24h": 49,
+      "median_views_7d": 4.0,
+      "sample_24h": 48,
       "sample_2h": 28,
-      "sample_6h": 51,
+      "sample_6h": 50,
       "sample_72h": 45,
-      "sample_7d": 34,
-      "sample_size": 51
+      "sample_7d": 35,
+      "sample_size": 50
     },
     "discovery": {
-      "mature_engaged_sample": 23,
-      "mature_sample": 23,
-      "median_average_view_percentage": 17.17,
-      "median_engaged_views_per_view_percentage": 20.45,
+      "mature_engaged_sample": 22,
+      "mature_sample": 22,
+      "median_average_view_percentage": 16.79,
+      "median_engaged_views_per_view_percentage": 19.75,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
       "median_views_24h": 3.0,
       "median_views_2h": 0.0,
       "median_views_6h": 1.0,
-      "median_views_72h": 5.5,
-      "median_views_7d": 6.0,
-      "sample_24h": 27,
+      "median_views_72h": 6.0,
+      "median_views_7d": 5.0,
+      "sample_24h": 26,
       "sample_2h": 17,
-      "sample_6h": 27,
-      "sample_72h": 26,
-      "sample_7d": 25,
+      "sample_6h": 26,
+      "sample_72h": 25,
+      "sample_7d": 24,
       "sample_size": 27
     },
     "money_stakes": {
-      "mature_engaged_sample": 18,
-      "mature_sample": 18,
-      "median_average_view_percentage": 1.36,
-      "median_engaged_views_per_view_percentage": 3.79,
+      "mature_engaged_sample": 19,
+      "mature_sample": 19,
+      "median_average_view_percentage": 0.0,
+      "median_engaged_views_per_view_percentage": 0.0,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
       "median_views_24h": 1.0,
@@ -676,10 +676,10 @@
       "median_views_7d": 4.0,
       "sample_24h": 23,
       "sample_2h": 14,
-      "sample_6h": 22,
+      "sample_6h": 23,
       "sample_72h": 23,
       "sample_7d": 22,
-      "sample_size": 23
+      "sample_size": 24
     },
     "social_exposure": {
       "mature_engaged_sample": 16,
@@ -703,10 +703,10 @@
   },
   "lead_gender_performance": {
     "female": {
-      "mature_engaged_sample": 93,
-      "mature_sample": 94,
-      "median_average_view_percentage": 7.7,
-      "median_engaged_views_per_view_percentage": 10.2,
+      "mature_engaged_sample": 96,
+      "mature_sample": 97,
+      "median_average_view_percentage": 8.75,
+      "median_engaged_views_per_view_percentage": 9.94,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
       "median_views_24h": 1.0,
@@ -714,11 +714,11 @@
       "median_views_6h": 0.0,
       "median_views_72h": 2.0,
       "median_views_7d": 3.0,
-      "sample_24h": 117,
+      "sample_24h": 116,
       "sample_2h": 70,
-      "sample_6h": 118,
+      "sample_6h": 117,
       "sample_72h": 111,
-      "sample_7d": 98,
+      "sample_7d": 96,
       "sample_size": 119
     },
     "male": {
@@ -732,21 +732,21 @@
       "median_views_2h": 0.0,
       "median_views_6h": 1.0,
       "median_views_72h": 5.0,
-      "median_views_7d": 6.0,
+      "median_views_7d": 5.0,
       "sample_24h": 28,
       "sample_2h": 18,
       "sample_6h": 28,
       "sample_72h": 25,
-      "sample_7d": 20,
+      "sample_7d": 22,
       "sample_size": 29
     }
   },
   "learning": {
     "analytics_weight": "normal",
     "checkpoint_samples": {
-      "24h": 145,
+      "24h": 144,
       "2h": 88,
-      "6h": 146,
+      "6h": 145,
       "72h": 136,
       "7d": 118
     },
@@ -791,6 +791,10 @@
       "sample_size": 1
     },
     {
+      "category": "property",
+      "sample_size": 4
+    },
+    {
       "category": "sports",
       "sample_size": 1
     },
@@ -803,20 +807,20 @@
     "sample_rows": 4,
     "top": [
       {
-        "engaged_view_rate_percentage": 34.71,
-        "engaged_views": 537,
-        "estimated_minutes_watched": 158,
+        "engaged_view_rate_percentage": 35.15,
+        "engaged_views": 569,
+        "estimated_minutes_watched": 171,
         "insightPlaybackLocationType": "SHORTS_FEED",
-        "view_share_percentage": 55.79,
-        "views": 1547
+        "view_share_percentage": 56.25,
+        "views": 1619
       },
       {
-        "engaged_view_rate_percentage": 3.86,
-        "engaged_views": 47,
-        "estimated_minutes_watched": 43,
+        "engaged_view_rate_percentage": 3.99,
+        "engaged_views": 50,
+        "estimated_minutes_watched": 45,
         "insightPlaybackLocationType": "WATCH",
-        "view_share_percentage": 43.96,
-        "views": 1219
+        "view_share_percentage": 43.5,
+        "views": 1252
       },
       {
         "engaged_view_rate_percentage": 100.0,
@@ -831,29 +835,29 @@
         "engaged_views": 0,
         "estimated_minutes_watched": 0,
         "insightPlaybackLocationType": "BROWSE",
-        "view_share_percentage": 0.11,
+        "view_share_percentage": 0.1,
         "views": 3
       }
     ],
-    "views_total": 2773
+    "views_total": 2878
   },
   "publication_spacing_performance": {
     "bucket_performance": {
       "over_60m": {
-        "mature_engaged_sample": 115,
-        "mature_sample": 116,
+        "mature_engaged_sample": 117,
+        "mature_sample": 118,
         "median_average_view_percentage": 10.49,
-        "median_engaged_views_per_view_percentage": 14.29,
+        "median_engaged_views_per_view_percentage": 12.5,
         "median_shares": 0.0,
         "median_subscribers_gained": 0.0,
-        "median_views_24h": 2.0,
+        "median_views_24h": 1.0,
         "median_views_2h": 0.0,
         "median_views_6h": 0.0,
         "median_views_72h": 3.0,
-        "median_views_7d": 4.0,
-        "sample_24h": 144,
-        "sample_2h": 88,
-        "sample_6h": 145,
+        "median_views_7d": 3.0,
+        "sample_24h": 143,
+        "sample_2h": 87,
+        "sample_6h": 144,
         "sample_72h": 135,
         "sample_7d": 117,
         "sample_size": 147
@@ -862,8 +866,8 @@
     "exact_gap_minute_samples": {
       "1080": 1,
       "180": 89,
-      "360": 29,
-      "540": 28
+      "360": 28,
+      "540": 29
     },
     "interpretation": "observational evidence only; publication spacing is not changed automatically",
     "timezone": "Asia/Singapore"
@@ -872,25 +876,25 @@
     "03": {
       "mature_engaged_sample": 22,
       "mature_sample": 22,
-      "median_average_view_percentage": 22.81,
+      "median_average_view_percentage": 25.59,
       "median_engaged_views_per_view_percentage": 14.29,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
       "median_views_24h": 3.0,
       "median_views_2h": null,
       "median_views_6h": 0.0,
-      "median_views_72h": 3.0,
+      "median_views_72h": 3.5,
       "median_views_7d": 5.0,
-      "sample_24h": 29,
+      "sample_24h": 28,
       "sample_2h": 0,
       "sample_6h": 29,
-      "sample_72h": 27,
+      "sample_72h": 26,
       "sample_7d": 23,
       "sample_size": 29
     },
     "06": {
-      "mature_engaged_sample": 22,
-      "mature_sample": 23,
+      "mature_engaged_sample": 23,
+      "mature_sample": 24,
       "median_average_view_percentage": 0.0,
       "median_engaged_views_per_view_percentage": 0.0,
       "median_shares": 0.0,
@@ -899,17 +903,17 @@
       "median_views_2h": 0.0,
       "median_views_6h": 0.0,
       "median_views_72h": 2.0,
-      "median_views_7d": 4.0,
-      "sample_24h": 29,
+      "median_views_7d": 3.0,
+      "sample_24h": 28,
       "sample_2h": 29,
-      "sample_6h": 29,
-      "sample_72h": 27,
+      "sample_6h": 28,
+      "sample_72h": 26,
       "sample_7d": 23,
       "sample_size": 29
     },
     "12": {
-      "mature_engaged_sample": 22,
-      "mature_sample": 22,
+      "mature_engaged_sample": 24,
+      "mature_sample": 24,
       "median_average_view_percentage": 9.62,
       "median_engaged_views_per_view_percentage": 17.86,
       "median_shares": 0.0,
@@ -919,7 +923,7 @@
       "median_views_6h": 2.0,
       "median_views_72h": 2.5,
       "median_views_7d": 3.5,
-      "sample_24h": 29,
+      "sample_24h": 30,
       "sample_2h": 30,
       "sample_6h": 29,
       "sample_72h": 28,
@@ -941,14 +945,14 @@
       "sample_24h": 29,
       "sample_2h": 0,
       "sample_6h": 29,
-      "sample_72h": 27,
+      "sample_72h": 28,
       "sample_7d": 24,
       "sample_size": 30
     },
     "18": {
       "mature_engaged_sample": 24,
       "mature_sample": 24,
-      "median_average_view_percentage": 11.13,
+      "median_average_view_percentage": 11.7,
       "median_engaged_views_per_view_percentage": 14.08,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
@@ -960,7 +964,7 @@
       "sample_24h": 29,
       "sample_2h": 29,
       "sample_6h": 30,
-      "sample_72h": 27,
+      "sample_72h": 28,
       "sample_7d": 24,
       "sample_size": 30
     }
@@ -969,25 +973,25 @@
     "03:00": {
       "mature_engaged_sample": 22,
       "mature_sample": 22,
-      "median_average_view_percentage": 22.81,
+      "median_average_view_percentage": 25.59,
       "median_engaged_views_per_view_percentage": 14.29,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
       "median_views_24h": 3.0,
       "median_views_2h": null,
       "median_views_6h": 0.0,
-      "median_views_72h": 3.0,
+      "median_views_72h": 3.5,
       "median_views_7d": 5.0,
-      "sample_24h": 29,
+      "sample_24h": 28,
       "sample_2h": 0,
       "sample_6h": 29,
-      "sample_72h": 27,
+      "sample_72h": 26,
       "sample_7d": 23,
       "sample_size": 29
     },
     "06:00": {
-      "mature_engaged_sample": 22,
-      "mature_sample": 23,
+      "mature_engaged_sample": 23,
+      "mature_sample": 24,
       "median_average_view_percentage": 0.0,
       "median_engaged_views_per_view_percentage": 0.0,
       "median_shares": 0.0,
@@ -996,17 +1000,17 @@
       "median_views_2h": 0.0,
       "median_views_6h": 0.0,
       "median_views_72h": 2.0,
-      "median_views_7d": 4.0,
-      "sample_24h": 29,
+      "median_views_7d": 3.0,
+      "sample_24h": 28,
       "sample_2h": 29,
-      "sample_6h": 29,
-      "sample_72h": 27,
+      "sample_6h": 28,
+      "sample_72h": 26,
       "sample_7d": 23,
       "sample_size": 29
     },
     "12:00": {
-      "mature_engaged_sample": 22,
-      "mature_sample": 22,
+      "mature_engaged_sample": 24,
+      "mature_sample": 24,
       "median_average_view_percentage": 9.62,
       "median_engaged_views_per_view_percentage": 17.86,
       "median_shares": 0.0,
@@ -1016,7 +1020,7 @@
       "median_views_6h": 2.0,
       "median_views_72h": 2.5,
       "median_views_7d": 3.5,
-      "sample_24h": 29,
+      "sample_24h": 30,
       "sample_2h": 30,
       "sample_6h": 29,
       "sample_72h": 28,
@@ -1038,14 +1042,14 @@
       "sample_24h": 29,
       "sample_2h": 0,
       "sample_6h": 29,
-      "sample_72h": 27,
+      "sample_72h": 28,
       "sample_7d": 24,
       "sample_size": 30
     },
     "18:00": {
       "mature_engaged_sample": 24,
       "mature_sample": 24,
-      "median_average_view_percentage": 11.13,
+      "median_average_view_percentage": 11.7,
       "median_engaged_views_per_view_percentage": 14.08,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
@@ -1057,7 +1061,7 @@
       "sample_24h": 29,
       "sample_2h": 29,
       "sample_6h": 30,
-      "sample_72h": 27,
+      "sample_72h": 28,
       "sample_7d": 24,
       "sample_size": 30
     }
@@ -1066,25 +1070,25 @@
     "00-03": {
       "mature_engaged_sample": 22,
       "mature_sample": 22,
-      "median_average_view_percentage": 22.81,
+      "median_average_view_percentage": 25.59,
       "median_engaged_views_per_view_percentage": 14.29,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
       "median_views_24h": 3.0,
       "median_views_2h": null,
       "median_views_6h": 0.0,
-      "median_views_72h": 3.0,
+      "median_views_72h": 3.5,
       "median_views_7d": 5.0,
-      "sample_24h": 29,
+      "sample_24h": 28,
       "sample_2h": 0,
       "sample_6h": 29,
-      "sample_72h": 27,
+      "sample_72h": 26,
       "sample_7d": 23,
       "sample_size": 29
     },
     "04-07": {
-      "mature_engaged_sample": 22,
-      "mature_sample": 23,
+      "mature_engaged_sample": 23,
+      "mature_sample": 24,
       "median_average_view_percentage": 0.0,
       "median_engaged_views_per_view_percentage": 0.0,
       "median_shares": 0.0,
@@ -1093,17 +1097,17 @@
       "median_views_2h": 0.0,
       "median_views_6h": 0.0,
       "median_views_72h": 2.0,
-      "median_views_7d": 4.0,
-      "sample_24h": 29,
+      "median_views_7d": 3.0,
+      "sample_24h": 28,
       "sample_2h": 29,
-      "sample_6h": 29,
-      "sample_72h": 27,
+      "sample_6h": 28,
+      "sample_72h": 26,
       "sample_7d": 23,
       "sample_size": 29
     },
     "12-15": {
-      "mature_engaged_sample": 47,
-      "mature_sample": 47,
+      "mature_engaged_sample": 49,
+      "mature_sample": 49,
       "median_average_view_percentage": 10.93,
       "median_engaged_views_per_view_percentage": 16.0,
       "median_shares": 0.0,
@@ -1111,19 +1115,19 @@
       "median_views_24h": 2.0,
       "median_views_2h": 0.0,
       "median_views_6h": 1.0,
-      "median_views_72h": 4.0,
+      "median_views_72h": 4.5,
       "median_views_7d": 6.0,
-      "sample_24h": 58,
+      "sample_24h": 59,
       "sample_2h": 30,
       "sample_6h": 58,
-      "sample_72h": 55,
+      "sample_72h": 56,
       "sample_7d": 48,
       "sample_size": 60
     },
     "16-19": {
       "mature_engaged_sample": 24,
       "mature_sample": 24,
-      "median_average_view_percentage": 11.13,
+      "median_average_view_percentage": 11.7,
       "median_engaged_views_per_view_percentage": 14.08,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
@@ -1135,7 +1139,7 @@
       "sample_24h": 29,
       "sample_2h": 29,
       "sample_6h": 30,
-      "sample_72h": 27,
+      "sample_72h": 28,
       "sample_7d": 24,
       "sample_size": 30
     }
@@ -1435,33 +1439,13 @@
   },
   "shorts_feed_diagnostics": {
     "classification_counts": {
-      "insufficient_evidence": 109,
-      "strong_distribution_strong_response": 19,
+      "insufficient_evidence": 110,
+      "strong_distribution_strong_response": 18,
       "strong_distribution_weak_response": 20
     },
     "distribution_checkpoint": "2h",
     "distribution_median_views": 0.0,
     "examples": [
-      {
-        "average_view_percentage": null,
-        "checkpoint_views": null,
-        "classification": "insufficient_evidence",
-        "content_id": "wd-f6546a7aa32b7453098cdea5",
-        "distribution_checkpoint": "2h",
-        "shorts_source_engaged_view_rate_percentage": null,
-        "shorts_source_views": null,
-        "title": "The Floor Plans at Her Birthday Party"
-      },
-      {
-        "average_view_percentage": 40.77,
-        "checkpoint_views": 0,
-        "classification": "strong_distribution_strong_response",
-        "content_id": "wd-f8413ce9a3f92583c0163a85",
-        "distribution_checkpoint": "2h",
-        "shorts_source_engaged_view_rate_percentage": 40.0,
-        "shorts_source_views": 5,
-        "title": "The Sponsor Logo Inside Her Tattoo"
-      },
       {
         "average_view_percentage": 35.52,
         "checkpoint_views": 0,
@@ -1741,6 +1725,26 @@
         "shorts_source_engaged_view_rate_percentage": null,
         "shorts_source_views": null,
         "title": "The VIP Bar Built Across His Stage Ramp"
+      },
+      {
+        "average_view_percentage": 30.12,
+        "checkpoint_views": 1,
+        "classification": "strong_distribution_weak_response",
+        "content_id": "wd-cb44d290c8f0d6e3c8a0cbde",
+        "distribution_checkpoint": "2h",
+        "shorts_source_engaged_view_rate_percentage": 12.5,
+        "shorts_source_views": 8,
+        "title": "The Approval Call to Her Ex-Husband"
+      },
+      {
+        "average_view_percentage": 2.73,
+        "checkpoint_views": null,
+        "classification": "insufficient_evidence",
+        "content_id": "wd-69ba0c9c2abaa6f7b90ca010",
+        "distribution_checkpoint": "2h",
+        "shorts_source_engaged_view_rate_percentage": null,
+        "shorts_source_views": null,
+        "title": "The Five-Dollar Button Beside Her Tip Jar"
       }
     ],
     "response_median_percentage": 18.77,
@@ -1750,17 +1754,17 @@
     "sample_rows": 2,
     "top": [
       {
-        "average_view_duration": 15,
-        "average_view_percentage": 30.510000000000005,
+        "average_view_duration": 16,
+        "average_view_percentage": 31.36,
         "dislikes": 0,
-        "engaged_view_rate_percentage": 21.2,
-        "engaged_views": 587,
-        "estimated_minutes_watched": 202,
+        "engaged_view_rate_percentage": 21.64,
+        "engaged_views": 622,
+        "estimated_minutes_watched": 217,
         "likes": 9,
         "shares": 0,
         "subscribedStatus": "UNSUBSCRIBED",
         "view_share_percentage": 99.86,
-        "views": 2769
+        "views": 2874
       },
       {
         "average_view_duration": 8,
@@ -1776,27 +1780,27 @@
         "views": 4
       }
     ],
-    "views_total": 2773
+    "views_total": 2878
   },
   "tone_performance": {
     "dramatic": {
-      "mature_engaged_sample": 22,
-      "mature_sample": 23,
-      "median_average_view_percentage": 10.93,
-      "median_engaged_views_per_view_percentage": 9.64,
+      "mature_engaged_sample": 21,
+      "mature_sample": 22,
+      "median_average_view_percentage": 7.42,
+      "median_engaged_views_per_view_percentage": 9.09,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
-      "median_views_24h": 2.0,
+      "median_views_24h": 1.5,
       "median_views_2h": 0.0,
       "median_views_6h": 0.0,
       "median_views_72h": 2.0,
       "median_views_7d": 3.0,
-      "sample_24h": 25,
-      "sample_2h": 17,
-      "sample_6h": 25,
-      "sample_72h": 25,
-      "sample_7d": 25,
-      "sample_size": 25
+      "sample_24h": 24,
+      "sample_2h": 16,
+      "sample_6h": 24,
+      "sample_72h": 24,
+      "sample_7d": 24,
+      "sample_size": 24
     },
     "dramatic_comedy": {
       "mature_engaged_sample": 9,
@@ -1818,42 +1822,42 @@
       "sample_size": 11
     },
     "natural": {
-      "mature_engaged_sample": 57,
-      "mature_sample": 57,
-      "median_average_view_percentage": 11.78,
-      "median_engaged_views_per_view_percentage": 20.45,
+      "mature_engaged_sample": 60,
+      "mature_sample": 60,
+      "median_average_view_percentage": 12.92,
+      "median_engaged_views_per_view_percentage": 20.23,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
       "median_views_24h": 2.0,
       "median_views_2h": 0.0,
       "median_views_6h": 1.0,
       "median_views_72h": 3.0,
-      "median_views_7d": 3.5,
+      "median_views_7d": 3.0,
       "sample_24h": 68,
       "sample_2h": 38,
       "sample_6h": 68,
       "sample_72h": 68,
-      "sample_7d": 54,
+      "sample_7d": 56,
       "sample_size": 68
     },
     "neutral": {
-      "mature_engaged_sample": 1,
-      "mature_sample": 1,
-      "median_average_view_percentage": 0.0,
-      "median_engaged_views_per_view_percentage": 0.0,
+      "mature_engaged_sample": 2,
+      "mature_sample": 2,
+      "median_average_view_percentage": 29.25,
+      "median_engaged_views_per_view_percentage": 19.45,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
-      "median_views_24h": 3.0,
+      "median_views_24h": 2.5,
       "median_views_2h": 0.0,
-      "median_views_6h": 1.0,
+      "median_views_6h": 0.5,
       "median_views_72h": 2.0,
       "median_views_7d": null,
-      "sample_24h": 13,
+      "sample_24h": 14,
       "sample_2h": 9,
-      "sample_6h": 15,
-      "sample_72h": 4,
+      "sample_6h": 16,
+      "sample_72h": 6,
       "sample_7d": 0,
-      "sample_size": 15
+      "sample_size": 16
     },
     "warm": {
       "mature_engaged_sample": 26,
@@ -1866,12 +1870,12 @@
       "median_views_2h": 0.0,
       "median_views_6h": 0.0,
       "median_views_72h": 4.0,
-      "median_views_7d": 5.0,
-      "sample_24h": 29,
-      "sample_2h": 18,
-      "sample_6h": 28,
-      "sample_72h": 29,
-      "sample_7d": 29,
+      "median_views_7d": 5.5,
+      "sample_24h": 28,
+      "sample_2h": 19,
+      "sample_6h": 27,
+      "sample_72h": 28,
+      "sample_7d": 28,
       "sample_size": 29
     }
   },
@@ -2003,7 +2007,7 @@
       "views_7d": 98
     },
     {
-      "average_view_percentage": 26.11,
+      "average_view_percentage": 26.16,
       "category": "wedding",
       "checkpoint_observations": {
         "24h": {
@@ -2045,7 +2049,7 @@
       "views_7d": 92
     },
     {
-      "average_view_percentage": 39.4,
+      "average_view_percentage": 44.98,
       "category": "wedding",
       "checkpoint_observations": {
         "24h": {
@@ -2091,43 +2095,43 @@
     "sample_rows": 7,
     "top": [
       {
-        "engaged_view_rate_percentage": 15.42,
-        "engaged_views": 248,
-        "estimated_minutes_watched": 89,
+        "engaged_view_rate_percentage": 15.57,
+        "engaged_views": 257,
+        "estimated_minutes_watched": 93,
         "insightTrafficSourceType": "YT_SEARCH",
-        "view_share_percentage": 57.99,
-        "views": 1608
+        "view_share_percentage": 57.37,
+        "views": 1651
       },
       {
-        "engaged_view_rate_percentage": 23.33,
-        "engaged_views": 231,
-        "estimated_minutes_watched": 83,
+        "engaged_view_rate_percentage": 24.04,
+        "engaged_views": 251,
+        "estimated_minutes_watched": 92,
         "insightTrafficSourceType": "SHORTS",
-        "view_share_percentage": 35.7,
-        "views": 990
+        "view_share_percentage": 36.28,
+        "views": 1044
       },
       {
-        "engaged_view_rate_percentage": 68.38,
-        "engaged_views": 93,
+        "engaged_view_rate_percentage": 68.57,
+        "engaged_views": 96,
         "estimated_minutes_watched": 23,
         "insightTrafficSourceType": "EXT_URL",
-        "view_share_percentage": 4.9,
-        "views": 136
+        "view_share_percentage": 4.86,
+        "views": 140
+      },
+      {
+        "engaged_view_rate_percentage": 50.0,
+        "engaged_views": 10,
+        "estimated_minutes_watched": 5,
+        "insightTrafficSourceType": "HASHTAGS",
+        "view_share_percentage": 0.69,
+        "views": 20
       },
       {
         "engaged_view_rate_percentage": 43.75,
         "engaged_views": 7,
         "estimated_minutes_watched": 1,
         "insightTrafficSourceType": "YT_OTHER_PAGE",
-        "view_share_percentage": 0.58,
-        "views": 16
-      },
-      {
-        "engaged_view_rate_percentage": 43.75,
-        "engaged_views": 7,
-        "estimated_minutes_watched": 4,
-        "insightTrafficSourceType": "HASHTAGS",
-        "view_share_percentage": 0.58,
+        "view_share_percentage": 0.56,
         "views": 16
       },
       {
@@ -2135,7 +2139,7 @@
         "engaged_views": 2,
         "estimated_minutes_watched": 0,
         "insightTrafficSourceType": "SUBSCRIBER",
-        "view_share_percentage": 0.18,
+        "view_share_percentage": 0.17,
         "views": 5
       },
       {
@@ -2147,24 +2151,24 @@
         "views": 2
       }
     ],
-    "views_total": 2773
+    "views_total": 2878
   },
   "trend_performance": {
     "evergreen": {
-      "mature_engaged_sample": 115,
-      "mature_sample": 116,
-      "median_average_view_percentage": 10.49,
-      "median_engaged_views_per_view_percentage": 14.29,
+      "mature_engaged_sample": 118,
+      "mature_sample": 119,
+      "median_average_view_percentage": 10.93,
+      "median_engaged_views_per_view_percentage": 13.39,
       "median_shares": 0.0,
       "median_subscribers_gained": 0.0,
-      "median_views_24h": 2.0,
+      "median_views_24h": 1.5,
       "median_views_2h": 0.0,
       "median_views_6h": 0.0,
       "median_views_72h": 3.0,
-      "median_views_7d": 4.0,
-      "sample_24h": 145,
+      "median_views_7d": 3.5,
+      "sample_24h": 144,
       "sample_2h": 88,
-      "sample_6h": 146,
+      "sample_6h": 145,
       "sample_72h": 136,
       "sample_7d": 118,
       "sample_size": 148
