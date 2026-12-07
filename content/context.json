@@ -4,14 +4,14 @@
     "audience_signals": {
       "dominant_countries": [
         {
-          "average_view_duration": 21,
-          "average_view_percentage": 40.53,
+          "average_view_duration": 16,
+          "average_view_percentage": 31.58,
           "country": "US",
-          "engaged_view_rate_percentage": 45.31,
-          "engaged_views": 193,
-          "estimated_minutes_watched": 73,
-          "view_share_percentage": 67.09,
-          "views": 426
+          "engaged_view_rate_percentage": 43.12,
+          "engaged_views": 138,
+          "estimated_minutes_watched": 42,
+          "view_share_percentage": 60.49,
+          "views": 320
         },
         {
           "average_view_duration": 13,
@@ -20,7 +20,7 @@
           "engaged_view_rate_percentage": 28.69,
           "engaged_views": 35,
           "estimated_minutes_watched": 10,
-          "view_share_percentage": 19.21,
+          "view_share_percentage": 23.06,
           "views": 122
         },
         {
@@ -30,7 +30,7 @@
           "engaged_view_rate_percentage": 34.38,
           "engaged_views": 22,
           "estimated_minutes_watched": 6,
-          "view_share_percentage": 10.08,
+          "view_share_percentage": 12.1,
           "views": 64
         },
         {
@@ -40,49 +40,49 @@
           "engaged_view_rate_percentage": 43.48,
           "engaged_views": 10,
           "estimated_minutes_watched": 2,
-          "view_share_percentage": 3.62,
+          "view_share_percentage": 4.35,
           "views": 23
         }
       ],
       "dominant_traffic_sources": [
         {
-          "engaged_view_rate_percentage": 15.36,
-          "engaged_views": 251,
-          "estimated_minutes_watched": 90,
+          "engaged_view_rate_percentage": 15.42,
+          "engaged_views": 248,
+          "estimated_minutes_watched": 89,
           "insightTrafficSourceType": "YT_SEARCH",
-          "view_share_percentage": 55.69,
-          "views": 1634
+          "view_share_percentage": 57.99,
+          "views": 1608
         },
         {
-          "engaged_view_rate_percentage": 26.74,
-          "engaged_views": 300,
-          "estimated_minutes_watched": 119,
+          "engaged_view_rate_percentage": 23.33,
+          "engaged_views": 231,
+          "estimated_minutes_watched": 83,
           "insightTrafficSourceType": "SHORTS",
-          "view_share_percentage": 38.24,
-          "views": 1122
+          "view_share_percentage": 35.7,
+          "views": 990
         },
         {
           "engaged_view_rate_percentage": 68.38,
           "engaged_views": 93,
           "estimated_minutes_watched": 23,
           "insightTrafficSourceType": "EXT_URL",
-          "view_share_percentage": 4.64,
+          "view_share_percentage": 4.9,
           "views": 136
         },
         {
-          "engaged_view_rate_percentage": 42.11,
-          "engaged_views": 8,
-          "estimated_minutes_watched": 2,
+          "engaged_view_rate_percentage": 43.75,
+          "engaged_views": 7,
+          "estimated_minutes_watched": 1,
           "insightTrafficSourceType": "YT_OTHER_PAGE",
-          "view_share_percentage": 0.65,
-          "views": 19
+          "view_share_percentage": 0.58,
+          "views": 16
         },
         {
           "engaged_view_rate_percentage": 43.75,
           "engaged_views": 7,
           "estimated_minutes_watched": 4,
           "insightTrafficSourceType": "HASHTAGS",
-          "view_share_percentage": 0.55,
+          "view_share_percentage": 0.58,
           "views": 16
         }
       ]
@@ -101,7 +101,7 @@
         {
           "average_view_percentage": 17.17,
           "dimension": "hook_type",
-          "evidence_median_views": 7.0,
+          "evidence_median_views": 6.5,
           "mature_sample": 23,
           "sample_size": 27,
           "value": "discovery"
@@ -111,14 +111,14 @@
           "dimension": "category",
           "evidence_median_views": 6.0,
           "mature_sample": 35,
-          "sample_size": 41,
+          "sample_size": 42,
           "value": "family"
         },
         {
-          "average_view_percentage": 11.78,
+          "average_view_percentage": 11.68,
           "dimension": "hook_type",
-          "evidence_median_views": 6.0,
-          "mature_sample": 19,
+          "evidence_median_views": 5.0,
+          "mature_sample": 18,
           "sample_size": 23,
           "value": "confession"
         },
@@ -141,20 +141,20 @@
       ],
       "weak_patterns": [
         {
-          "average_view_percentage": null,
-          "dimension": "story_tone",
-          "evidence_median_views": 1.5,
-          "mature_sample": 0,
-          "sample_size": 13,
-          "value": "neutral"
-        },
-        {
           "average_view_percentage": 0.0,
           "dimension": "category",
           "evidence_median_views": 2.0,
           "mature_sample": 16,
           "sample_size": 25,
           "value": "workplace"
+        },
+        {
+          "average_view_percentage": null,
+          "dimension": "story_tone",
+          "evidence_median_views": 3.0,
+          "mature_sample": 0,
+          "sample_size": 14,
+          "value": "neutral"
         },
         {
           "average_view_percentage": 3.35,
@@ -175,7 +175,7 @@
       ]
     },
     "data_freshness": {
-      "latest_realtime_snapshot": "2026-12-06T23:30:29Z",
+      "latest_realtime_snapshot": "2026-12-07T05:30:30Z",
       "videos_analyzed": 148
     },
     "distribution_signals": {
@@ -209,22 +209,21 @@
         }
       ]
     },
-    "generated_at": "2026-12-06T23:30:29Z",
+    "generated_at": "2026-12-07T05:30:30Z",
     "learning": {
       "analytics_weight": "normal",
       "checkpoint_samples": {
-        "24h": 144,
+        "24h": 145,
         "2h": 88,
         "6h": 145,
-        "72h": 136,
+        "72h": 135,
         "7d": 118
       },
       "minimum_pattern_sample": 12,
       "stage": "established"
     },
     "warnings": [
-      "Optional retention returned empty curves for 23 due checkpoints; will retry",
-      "Optional retention unavailable for 1 due checkpoints (HTTPError); will retry"
+      "Optional retention returned empty curves for 24 due checkpoints; will retry"
     ]
   },
   "background_categories": [

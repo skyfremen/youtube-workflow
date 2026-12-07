@@ -12,11 +12,10 @@
     "retention": true,
     "traffic_source": true
   },
-  "generated_at": "2026-12-06T23:30:29Z",
-  "latest_realtime_snapshot": "realtime/2026-12-06/analytics-20261206T233029Z.json",
-  "latest_reporting_date": "2026-12-05T08:00:00Z",
+  "generated_at": "2026-12-07T05:30:30Z",
+  "latest_realtime_snapshot": "realtime/2026-12-07/analytics-20261207T053030Z.json",
+  "latest_reporting_date": "2026-12-06T08:00:00Z",
   "warnings": [
-    "Optional retention returned empty curves for 23 due checkpoints; will retry",
-    "Optional retention unavailable for 1 due checkpoints (HTTPError); will retry"
+    "Optional retention returned empty curves for 24 due checkpoints; will retry"
   ]
 }
