@@ -50,16 +50,16 @@
           "engaged_views": 248,
           "estimated_minutes_watched": 91,
           "insightTrafficSourceType": "YT_SEARCH",
-          "view_share_percentage": 58.09,
+          "view_share_percentage": 58.13,
           "views": 1623
         },
         {
-          "engaged_view_rate_percentage": 22.55,
+          "engaged_view_rate_percentage": 22.59,
           "engaged_views": 223,
           "estimated_minutes_watched": 82,
           "insightTrafficSourceType": "SHORTS",
-          "view_share_percentage": 35.4,
-          "views": 989
+          "view_share_percentage": 35.35,
+          "views": 987
         },
         {
           "engaged_view_rate_percentage": 68.57,
@@ -95,24 +95,32 @@
           "dimension": "category",
           "evidence_median_views": 7.0,
           "mature_sample": 28,
-          "sample_size": 30,
+          "sample_size": 31,
           "value": "wedding"
         },
         {
-          "average_view_percentage": 14.54,
+          "average_view_percentage": 15.95,
           "dimension": "category",
-          "evidence_median_views": 5.5,
+          "evidence_median_views": 6.0,
           "mature_sample": 34,
-          "sample_size": 43,
+          "sample_size": 42,
           "value": "family"
         },
         {
-          "average_view_percentage": 10.83,
+          "average_view_percentage": 9.2,
           "dimension": "story_tone",
-          "evidence_median_views": 5.5,
-          "mature_sample": 26,
-          "sample_size": 29,
+          "evidence_median_views": 6.0,
+          "mature_sample": 25,
+          "sample_size": 28,
           "value": "warm"
+        },
+        {
+          "average_view_percentage": 12.69,
+          "dimension": "hook_type",
+          "evidence_median_views": 5.0,
+          "mature_sample": 38,
+          "sample_size": 50,
+          "value": "contradiction"
         },
         {
           "average_view_percentage": 12.46,
@@ -121,14 +129,6 @@
           "mature_sample": 19,
           "sample_size": 24,
           "value": "confession"
-        },
-        {
-          "average_view_percentage": 12.31,
-          "dimension": "hook_type",
-          "evidence_median_views": 4.0,
-          "mature_sample": 39,
-          "sample_size": 50,
-          "value": "contradiction"
         },
         {
           "average_view_percentage": 0.0,
@@ -149,11 +149,11 @@
           "value": "consumer"
         },
         {
-          "average_view_percentage": 0.0,
+          "average_view_percentage": 25.14,
           "dimension": "story_tone",
           "evidence_median_views": 2.0,
-          "mature_sample": 3,
-          "sample_size": 17,
+          "mature_sample": 4,
+          "sample_size": 19,
           "value": "neutral"
         },
         {
@@ -165,28 +165,28 @@
           "value": "workplace"
         },
         {
-          "average_view_percentage": 10.05,
-          "dimension": "trend_lane",
+          "average_view_percentage": 3.91,
+          "dimension": "story_tone",
           "evidence_median_views": 3.0,
-          "mature_sample": 119,
-          "sample_size": 148,
-          "value": "evergreen"
+          "mature_sample": 21,
+          "sample_size": 23,
+          "value": "dramatic"
         }
       ]
     },
     "data_freshness": {
-      "latest_realtime_snapshot": "2026-12-08T05:30:31Z",
+      "latest_realtime_snapshot": "2026-12-08T11:30:33Z",
       "videos_analyzed": 148
     },
     "distribution_signals": {
       "strong_publish_windows_sgt": [
         {
-          "evidence_median_views": 4.0,
+          "evidence_median_views": 4.5,
           "sample_size": 60,
           "window": "12-15"
         },
         {
-          "evidence_median_views": 3.5,
+          "evidence_median_views": 4.0,
           "sample_size": 29,
           "window": "00-03"
         },
@@ -209,11 +209,11 @@
         }
       ]
     },
-    "generated_at": "2026-12-08T05:30:31Z",
+    "generated_at": "2026-12-08T11:30:33Z",
     "learning": {
       "analytics_weight": "normal",
       "checkpoint_samples": {
-        "24h": 145,
+        "24h": 143,
         "2h": 88,
         "6h": 145,
         "72h": 135,
@@ -223,7 +223,7 @@
       "stage": "established"
     },
     "warnings": [
-      "Optional retention returned empty curves for 24 due checkpoints; will retry"
+      "Optional retention returned empty curves for 22 due checkpoints; will retry"
     ]
   },
   "background_categories": [
