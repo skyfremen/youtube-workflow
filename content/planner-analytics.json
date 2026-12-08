@@ -150,7 +150,7 @@
       {
         "average_view_percentage": 25.14,
         "dimension": "story_tone",
-        "evidence_median_views": 2.0,
+        "evidence_median_views": 1.5,
         "mature_sample": 4,
         "sample_size": 19,
         "value": "neutral"
@@ -174,20 +174,20 @@
     ]
   },
   "data_freshness": {
-    "latest_realtime_snapshot": "2026-12-08T11:30:33Z",
+    "latest_realtime_snapshot": "2026-12-08T17:30:36Z",
     "videos_analyzed": 148
   },
   "distribution_signals": {
     "strong_publish_windows_sgt": [
       {
-        "evidence_median_views": 4.5,
-        "sample_size": 60,
-        "window": "12-15"
-      },
-      {
         "evidence_median_views": 4.0,
         "sample_size": 29,
         "window": "00-03"
+      },
+      {
+        "evidence_median_views": 4.0,
+        "sample_size": 60,
+        "window": "12-15"
       },
       {
         "evidence_median_views": 2.0,
@@ -208,20 +208,20 @@
       }
     ]
   },
-  "generated_at": "2026-12-08T11:30:33Z",
+  "generated_at": "2026-12-08T17:30:36Z",
   "learning": {
     "analytics_weight": "normal",
     "checkpoint_samples": {
-      "24h": 143,
+      "24h": 145,
       "2h": 88,
-      "6h": 145,
-      "72h": 135,
+      "6h": 146,
+      "72h": 136,
       "7d": 118
     },
     "minimum_pattern_sample": 12,
     "stage": "established"
   },
   "warnings": [
-    "Optional retention returned empty curves for 22 due checkpoints; will retry"
+    "Optional retention returned empty curves for 24 due checkpoints; will retry"
   ]
 }
