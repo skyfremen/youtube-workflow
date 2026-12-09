@@ -148,6 +148,14 @@
         "value": "workplace"
       },
       {
+        "average_view_percentage": 13.81,
+        "dimension": "story_tone",
+        "evidence_median_views": 3.5,
+        "mature_sample": 9,
+        "sample_size": 24,
+        "value": "neutral"
+      },
+      {
         "average_view_percentage": 7.75,
         "dimension": "story_tone",
         "evidence_median_views": 3.5,
@@ -162,19 +170,11 @@
         "mature_sample": 118,
         "sample_size": 148,
         "value": "evergreen"
-      },
-      {
-        "average_view_percentage": 13.53,
-        "dimension": "story_tone",
-        "evidence_median_views": 4.0,
-        "mature_sample": 59,
-        "sample_size": 67,
-        "value": "natural"
       }
     ]
   },
   "data_freshness": {
-    "latest_realtime_snapshot": "2026-12-09T11:30:33Z",
+    "latest_realtime_snapshot": "2026-12-09T17:30:36Z",
     "videos_analyzed": 148
   },
   "distribution_signals": {
@@ -185,7 +185,7 @@
         "window": "00-03"
       },
       {
-        "evidence_median_views": 4.5,
+        "evidence_median_views": 4.0,
         "sample_size": 60,
         "window": "12-15"
       },
@@ -208,20 +208,21 @@
       }
     ]
   },
-  "generated_at": "2026-12-09T11:30:33Z",
+  "generated_at": "2026-12-09T17:30:36Z",
   "learning": {
     "analytics_weight": "normal",
     "checkpoint_samples": {
-      "24h": 143,
+      "24h": 145,
       "2h": 88,
-      "6h": 145,
-      "72h": 135,
+      "6h": 146,
+      "72h": 136,
       "7d": 118
     },
     "minimum_pattern_sample": 12,
     "stage": "established"
   },
   "warnings": [
+    "Optional Reporting reports for 173aa8f3-8d0a-4e4f-8029-b0e6bbdcab67 unavailable: HTTPError",
     "Optional retention returned empty curves for 24 due checkpoints; will retry"
   ]
 }
