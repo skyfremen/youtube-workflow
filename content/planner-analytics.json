@@ -140,20 +140,20 @@
     ],
     "weak_patterns": [
       {
+        "average_view_percentage": 16.6,
+        "dimension": "story_tone",
+        "evidence_median_views": 2.0,
+        "mature_sample": 18,
+        "sample_size": 30,
+        "value": "neutral"
+      },
+      {
         "average_view_percentage": 0.0,
         "dimension": "category",
         "evidence_median_views": 2.0,
         "mature_sample": 23,
         "sample_size": 30,
         "value": "workplace"
-      },
-      {
-        "average_view_percentage": 16.6,
-        "dimension": "story_tone",
-        "evidence_median_views": 2.5,
-        "mature_sample": 18,
-        "sample_size": 30,
-        "value": "neutral"
       },
       {
         "average_view_percentage": 0.66,
@@ -174,7 +174,7 @@
     ]
   },
   "data_freshness": {
-    "latest_realtime_snapshot": "2026-12-12T11:30:31Z",
+    "latest_realtime_snapshot": "2026-12-12T17:30:32Z",
     "videos_analyzed": 148
   },
   "distribution_signals": {
@@ -190,7 +190,7 @@
         "window": "04-07"
       },
       {
-        "evidence_median_views": 2.5,
+        "evidence_median_views": 2.0,
         "sample_size": 60,
         "window": "12-15"
       }
@@ -202,26 +202,26 @@
         "window": "16-19"
       },
       {
-        "evidence_median_views": 2.5,
+        "evidence_median_views": 2.0,
         "sample_size": 60,
         "window": "12-15"
       }
     ]
   },
-  "generated_at": "2026-12-12T11:30:31Z",
+  "generated_at": "2026-12-12T17:30:32Z",
   "learning": {
     "analytics_weight": "normal",
     "checkpoint_samples": {
-      "24h": 143,
+      "24h": 145,
       "2h": 88,
-      "6h": 145,
-      "72h": 135,
+      "6h": 146,
+      "72h": 136,
       "7d": 118
     },
     "minimum_pattern_sample": 12,
     "stage": "established"
   },
   "warnings": [
-    "Optional retention returned empty curves for 23 due checkpoints; will retry"
+    "Optional retention returned empty curves for 24 due checkpoints; will retry"
   ]
 }
