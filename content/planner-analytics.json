@@ -174,7 +174,7 @@
     ]
   },
   "data_freshness": {
-    "latest_realtime_snapshot": "2026-12-14T11:30:31Z",
+    "latest_realtime_snapshot": "2026-12-14T17:30:32Z",
     "videos_analyzed": 150
   },
   "distribution_signals": {
@@ -190,7 +190,7 @@
         "window": "00-03"
       },
       {
-        "evidence_median_views": 2.5,
+        "evidence_median_views": 3.0,
         "sample_size": 60,
         "window": "12-15"
       }
@@ -202,20 +202,20 @@
         "window": "16-19"
       },
       {
-        "evidence_median_views": 2.5,
+        "evidence_median_views": 3.0,
         "sample_size": 60,
         "window": "12-15"
       }
     ]
   },
-  "generated_at": "2026-12-14T11:30:31Z",
+  "generated_at": "2026-12-14T17:30:32Z",
   "learning": {
     "analytics_weight": "normal",
     "checkpoint_samples": {
-      "24h": 145,
+      "24h": 147,
       "2h": 89,
-      "6h": 147,
-      "72h": 137,
+      "6h": 148,
+      "72h": 138,
       "7d": 120
     },
     "minimum_pattern_sample": 12,
