@@ -91,28 +91,28 @@
       "soft_evidence_only": true,
       "supported_patterns": [
         {
-          "average_view_percentage": 16.41,
+          "average_view_percentage": 16.29,
           "dimension": "hook_type",
           "evidence_median_views": 9.5,
-          "mature_sample": 21,
-          "sample_size": 27,
+          "mature_sample": 22,
+          "sample_size": 28,
           "value": "discovery"
+        },
+        {
+          "average_view_percentage": 15.26,
+          "dimension": "category",
+          "evidence_median_views": 7.0,
+          "mature_sample": 26,
+          "sample_size": 30,
+          "value": "wedding"
         },
         {
           "average_view_percentage": 16.67,
           "dimension": "category",
           "evidence_median_views": 6.5,
           "mature_sample": 35,
-          "sample_size": 43,
+          "sample_size": 44,
           "value": "family"
-        },
-        {
-          "average_view_percentage": 12.31,
-          "dimension": "category",
-          "evidence_median_views": 6.5,
-          "mature_sample": 27,
-          "sample_size": 31,
-          "value": "wedding"
         },
         {
           "average_view_percentage": 9.2,
@@ -123,19 +123,19 @@
           "value": "warm"
         },
         {
-          "average_view_percentage": 16.6,
-          "dimension": "story_tone",
+          "average_view_percentage": 13.07,
+          "dimension": "hook_type",
           "evidence_median_views": 5.0,
-          "mature_sample": 26,
-          "sample_size": 31,
-          "value": "neutral"
+          "mature_sample": 47,
+          "sample_size": 58,
+          "value": "contradiction"
         },
         {
           "average_view_percentage": 0.0,
           "dimension": "hook_type",
-          "evidence_median_views": 4.5,
-          "mature_sample": 17,
-          "sample_size": 20,
+          "evidence_median_views": 5.0,
+          "mature_sample": 16,
+          "sample_size": 19,
           "value": "money_stakes"
         }
       ],
@@ -144,7 +144,7 @@
           "average_view_percentage": 0.0,
           "dimension": "category",
           "evidence_median_views": 2.5,
-          "mature_sample": 24,
+          "mature_sample": 25,
           "sample_size": 33,
           "value": "workplace"
         },
@@ -157,31 +157,31 @@
           "value": "social_exposure"
         },
         {
-          "average_view_percentage": 11.12,
-          "dimension": "trend_lane",
-          "evidence_median_views": 4.0,
-          "mature_sample": 122,
-          "sample_size": 150,
-          "value": "evergreen"
-        },
-        {
-          "average_view_percentage": 14.32,
+          "average_view_percentage": 12.92,
           "dimension": "story_tone",
           "evidence_median_views": 4.0,
-          "mature_sample": 62,
-          "sample_size": 82,
+          "mature_sample": 64,
+          "sample_size": 84,
           "value": "natural"
+        },
+        {
+          "average_view_percentage": 16.67,
+          "dimension": "hook_type",
+          "evidence_median_views": 4.0,
+          "mature_sample": 21,
+          "sample_size": 27,
+          "value": "confession"
         }
       ]
     },
     "data_freshness": {
-      "latest_realtime_snapshot": "2026-12-14T05:30:31Z",
+      "latest_realtime_snapshot": "2026-12-14T11:30:31Z",
       "videos_analyzed": 150
     },
     "distribution_signals": {
       "strong_publish_windows_sgt": [
         {
-          "evidence_median_views": 7.0,
+          "evidence_median_views": 5.0,
           "sample_size": 30,
           "window": "04-07"
         },
@@ -191,7 +191,7 @@
           "window": "00-03"
         },
         {
-          "evidence_median_views": 2.0,
+          "evidence_median_views": 2.5,
           "sample_size": 60,
           "window": "12-15"
         }
@@ -203,17 +203,17 @@
           "window": "16-19"
         },
         {
-          "evidence_median_views": 2.0,
+          "evidence_median_views": 2.5,
           "sample_size": 60,
           "window": "12-15"
         }
       ]
     },
-    "generated_at": "2026-12-14T05:30:31Z",
+    "generated_at": "2026-12-14T11:30:31Z",
     "learning": {
       "analytics_weight": "normal",
       "checkpoint_samples": {
-        "24h": 147,
+        "24h": 145,
         "2h": 89,
         "6h": 147,
         "72h": 137,
