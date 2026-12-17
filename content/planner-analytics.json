@@ -184,7 +184,7 @@
     ]
   },
   "data_freshness": {
-    "latest_realtime_snapshot": "2026-12-17T11:30:31Z",
+    "latest_realtime_snapshot": "2026-12-17T17:30:30Z",
     "videos_analyzed": 150
   },
   "distribution_signals": {
@@ -200,7 +200,7 @@
         "window": "00-03"
       },
       {
-        "evidence_median_views": 2.5,
+        "evidence_median_views": 2.0,
         "sample_size": 60,
         "window": "12-15"
       }
@@ -212,26 +212,26 @@
         "window": "16-19"
       },
       {
-        "evidence_median_views": 2.5,
+        "evidence_median_views": 2.0,
         "sample_size": 60,
         "window": "12-15"
       }
     ]
   },
-  "generated_at": "2026-12-17T11:30:31Z",
+  "generated_at": "2026-12-17T17:30:30Z",
   "learning": {
     "analytics_weight": "normal",
     "checkpoint_samples": {
-      "24h": 145,
+      "24h": 147,
       "2h": 90,
-      "6h": 149,
-      "72h": 137,
+      "6h": 150,
+      "72h": 138,
       "7d": 120
     },
     "minimum_pattern_sample": 12,
     "stage": "established"
   },
   "warnings": [
-    "Optional retention returned empty curves for 22 due checkpoints; will retry"
+    "Optional retention returned empty curves for 23 due checkpoints; will retry"
   ]
 }
