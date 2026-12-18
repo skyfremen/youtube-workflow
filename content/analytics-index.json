@@ -12,13 +12,10 @@
     "retention": true,
     "traffic_source": true
   },
-  "generated_at": "2026-12-18T05:30:34Z",
-  "latest_realtime_snapshot": "realtime/2026-12-18/analytics-20261218T053034Z.json",
+  "generated_at": "2026-12-18T11:30:35Z",
+  "latest_realtime_snapshot": "realtime/2026-12-18/analytics-20261218T113035Z.json",
   "latest_reporting_date": "2026-12-17T08:00:00Z",
   "warnings": [
-    "Optional video metric subscribersLost unavailable: HTTPError",
-    "Optional video metric videosAddedToPlaylists unavailable: HTTPError",
-    "Optional video metric videosRemovedFromPlaylists unavailable: HTTPError",
-    "Optional retention returned empty curves for 23 due checkpoints; will retry"
+    "Optional retention returned empty curves for 24 due checkpoints; will retry"
   ]
 }
