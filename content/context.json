@@ -56,27 +56,27 @@
       ],
       "dominant_traffic_sources": [
         {
-          "engaged_view_rate_percentage": 13.72,
-          "engaged_views": 296,
-          "estimated_minutes_watched": 110,
+          "engaged_view_rate_percentage": 13.76,
+          "engaged_views": 282,
+          "estimated_minutes_watched": 106,
           "insightTrafficSourceType": "YT_SEARCH",
-          "view_share_percentage": 55.56,
-          "views": 2157
+          "view_share_percentage": 54.41,
+          "views": 2049
         },
         {
-          "engaged_view_rate_percentage": 23.37,
-          "engaged_views": 358,
+          "engaged_view_rate_percentage": 23.34,
+          "engaged_views": 356,
           "estimated_minutes_watched": 139,
           "insightTrafficSourceType": "SHORTS",
-          "view_share_percentage": 39.46,
-          "views": 1532
+          "view_share_percentage": 40.49,
+          "views": 1525
         },
         {
           "engaged_view_rate_percentage": 69.18,
           "engaged_views": 101,
           "estimated_minutes_watched": 26,
           "insightTrafficSourceType": "EXT_URL",
-          "view_share_percentage": 3.76,
+          "view_share_percentage": 3.88,
           "views": 146
         },
         {
@@ -84,7 +84,7 @@
           "engaged_views": 9,
           "estimated_minutes_watched": 5,
           "insightTrafficSourceType": "HASHTAGS",
-          "view_share_percentage": 0.57,
+          "view_share_percentage": 0.58,
           "views": 22
         },
         {
@@ -92,7 +92,7 @@
           "engaged_views": 6,
           "estimated_minutes_watched": 1,
           "insightTrafficSourceType": "YT_OTHER_PAGE",
-          "view_share_percentage": 0.44,
+          "view_share_percentage": 0.45,
           "views": 17
         }
       ]
@@ -105,7 +105,7 @@
           "dimension": "hook_type",
           "evidence_median_views": 10.0,
           "mature_sample": 24,
-          "sample_size": 27,
+          "sample_size": 28,
           "value": "confession"
         },
         {
@@ -121,7 +121,7 @@
           "dimension": "category",
           "evidence_median_views": 8.0,
           "mature_sample": 34,
-          "sample_size": 45,
+          "sample_size": 46,
           "value": "family"
         },
         {
@@ -151,17 +151,9 @@
       ],
       "weak_patterns": [
         {
-          "average_view_percentage": 11.3,
-          "dimension": "hook_type",
-          "evidence_median_views": 3.0,
-          "mature_sample": 45,
-          "sample_size": 56,
-          "value": "contradiction"
-        },
-        {
           "average_view_percentage": 0.0,
           "dimension": "category",
-          "evidence_median_views": 3.0,
+          "evidence_median_views": 2.5,
           "mature_sample": 28,
           "sample_size": 35,
           "value": "workplace"
@@ -169,23 +161,31 @@
         {
           "average_view_percentage": 11.89,
           "dimension": "story_tone",
-          "evidence_median_views": 3.5,
+          "evidence_median_views": 3.0,
           "mature_sample": 72,
-          "sample_size": 96,
+          "sample_size": 97,
           "value": "natural"
         },
         {
-          "average_view_percentage": 11.32,
+          "average_view_percentage": 11.38,
+          "dimension": "hook_type",
+          "evidence_median_views": 3.0,
+          "mature_sample": 44,
+          "sample_size": 55,
+          "value": "contradiction"
+        },
+        {
+          "average_view_percentage": 11.33,
           "dimension": "trend_lane",
           "evidence_median_views": 4.0,
-          "mature_sample": 122,
+          "mature_sample": 121,
           "sample_size": 150,
           "value": "evergreen"
         }
       ]
     },
     "data_freshness": {
-      "latest_realtime_snapshot": "2026-12-18T23:30:49Z",
+      "latest_realtime_snapshot": "2026-12-19T05:30:33Z",
       "videos_analyzed": 150
     },
     "distribution_signals": {
@@ -219,21 +219,21 @@
         }
       ]
     },
-    "generated_at": "2026-12-18T23:30:49Z",
+    "generated_at": "2026-12-19T05:30:33Z",
     "learning": {
       "analytics_weight": "normal",
       "checkpoint_samples": {
-        "24h": 146,
+        "24h": 147,
         "2h": 90,
         "6h": 149,
-        "72h": 138,
+        "72h": 137,
         "7d": 120
       },
       "minimum_pattern_sample": 12,
       "stage": "established"
     },
     "warnings": [
-      "Optional retention returned empty curves for 23 due checkpoints; will retry"
+      "Optional retention returned empty curves for 24 due checkpoints; will retry"
     ]
   },
   "background_categories": [
