@@ -1,0 +1,53 @@
+{
+  "content_id": "wd-00543f09e8f299442dce8284",
+  "created_at": "2026-12-22T00:07:19.471186Z",
+  "evidence_version": 2,
+  "execution_id": "ex-7461f9f234765843413d3be2",
+  "expected_channel_id": "UCvrq2m9G4yrwPfL_X-QPzMA",
+  "item_blob_sha": "ac0edd7cfb2fd920dea7c0a6bdfc2126801175ae",
+  "record_type": "intent",
+  "request_blob_sha": "b351a08ddfdb77bf786f2244d6597464572ead6e",
+  "request_id": "rq-935a9f2378f9e924603b8872",
+  "request_path": "content/requests/rq-935a9f2378f9e924603b8872.json",
+  "request_source_sha": "85ca4335d317ec310ff9eb017f2d687e9e60556d",
+  "upload_body": {
+    "snippet": {
+      "categoryId": "24",
+      "description": "A customer brings a slice of birthday cake back to the bakery to thank the person whose name was on the box.\n\n#WackyDramas #Shorts #BakeryDrama #BirthdayCake #CakeBox #BakeryWorker #CoworkerCredit #WorkplaceConfession #CakeOrder #CustomerThanks",
+      "tags": [
+        "wd-id-5e9c9f2e80dc463802e0",
+        "wacky dramas",
+        "shorts",
+        "bakery worker takes credit for cake",
+        "wrong name on birthday cake",
+        "coworker fixes a cake order",
+        "customer thanks the wrong baker",
+        "cake box signed with wrong name",
+        "bakery workplace confession",
+        "boss gives coworker no credit",
+        "birthday cake bakery drama",
+        "WackyDramas",
+        "BakeryDrama",
+        "BirthdayCake",
+        "CakeBox",
+        "BakeryWorker",
+        "CoworkerCredit",
+        "WorkplaceConfession",
+        "CakeOrder",
+        "CustomerThanks"
+      ],
+      "title": "My Name on the Cake Box"
+    },
+    "status": {
+      "privacyStatus": "private",
+      "publishAt": "2027-01-22T19:00:00Z",
+      "selfDeclaredMadeForKids": false
+    }
+  },
+  "workflow": {
+    "code_commit_sha": "6a09140f11b1a9da50b9755a61e803009322f3b7",
+    "name": "Production",
+    "run_attempt": "1",
+    "run_id": "50930997348"
+  }
+}
