@@ -56,36 +56,36 @@
       ],
       "dominant_traffic_sources": [
         {
-          "engaged_view_rate_percentage": 13.31,
-          "engaged_views": 246,
-          "estimated_minutes_watched": 99,
+          "engaged_view_rate_percentage": 13.15,
+          "engaged_views": 248,
+          "estimated_minutes_watched": 100,
           "insightTrafficSourceType": "YT_SEARCH",
-          "view_share_percentage": 53.66,
-          "views": 1848
+          "view_share_percentage": 54.04,
+          "views": 1886
         },
         {
-          "engaged_view_rate_percentage": 23.81,
-          "engaged_views": 335,
+          "engaged_view_rate_percentage": 23.92,
+          "engaged_views": 338,
           "estimated_minutes_watched": 129,
           "insightTrafficSourceType": "SHORTS",
-          "view_share_percentage": 40.85,
-          "views": 1407
+          "view_share_percentage": 40.49,
+          "views": 1413
         },
         {
           "engaged_view_rate_percentage": 70.07,
           "engaged_views": 103,
           "estimated_minutes_watched": 26,
           "insightTrafficSourceType": "EXT_URL",
-          "view_share_percentage": 4.27,
+          "view_share_percentage": 4.21,
           "views": 147
         },
         {
-          "engaged_view_rate_percentage": 47.62,
+          "engaged_view_rate_percentage": 43.48,
           "engaged_views": 10,
           "estimated_minutes_watched": 5,
           "insightTrafficSourceType": "HASHTAGS",
-          "view_share_percentage": 0.61,
-          "views": 21
+          "view_share_percentage": 0.66,
+          "views": 23
         },
         {
           "engaged_view_rate_percentage": 31.25,
@@ -103,9 +103,9 @@
         {
           "average_view_percentage": 20.05,
           "dimension": "category",
-          "evidence_median_views": 6.5,
+          "evidence_median_views": 5.0,
           "mature_sample": 24,
-          "sample_size": 29,
+          "sample_size": 28,
           "value": "wedding"
         },
         {
@@ -117,28 +117,12 @@
           "value": "neutral"
         },
         {
-          "average_view_percentage": 0.0,
-          "dimension": "category",
-          "evidence_median_views": 3.0,
-          "mature_sample": 29,
-          "sample_size": 39,
-          "value": "workplace"
-        },
-        {
-          "average_view_percentage": 23.48,
+          "average_view_percentage": 22.2,
           "dimension": "hook_type",
           "evidence_median_views": 3.0,
-          "mature_sample": 30,
-          "sample_size": 37,
+          "mature_sample": 31,
+          "sample_size": 38,
           "value": "confession"
-        },
-        {
-          "average_view_percentage": 14.48,
-          "dimension": "hook_type",
-          "evidence_median_views": 3.0,
-          "mature_sample": 38,
-          "sample_size": 47,
-          "value": "contradiction"
         },
         {
           "average_view_percentage": 9.17,
@@ -147,51 +131,67 @@
           "mature_sample": 11,
           "sample_size": 18,
           "value": "money_stakes"
+        },
+        {
+          "average_view_percentage": 11.68,
+          "dimension": "hook_type",
+          "evidence_median_views": 2.5,
+          "mature_sample": 37,
+          "sample_size": 46,
+          "value": "contradiction"
+        },
+        {
+          "average_view_percentage": 10.56,
+          "dimension": "trend_lane",
+          "evidence_median_views": 2.5,
+          "mature_sample": 113,
+          "sample_size": 150,
+          "value": "evergreen"
         }
       ],
       "weak_patterns": [
         {
-          "average_view_percentage": 10.13,
+          "average_view_percentage": 9.17,
           "dimension": "story_tone",
           "evidence_median_views": 2.0,
-          "mature_sample": 78,
-          "sample_size": 97,
+          "mature_sample": 79,
+          "sample_size": 95,
           "value": "natural"
         },
         {
           "average_view_percentage": 0.0,
           "dimension": "hook_type",
           "evidence_median_views": 2.0,
-          "mature_sample": 19,
-          "sample_size": 29,
+          "mature_sample": 20,
+          "sample_size": 30,
           "value": "discovery"
         },
         {
           "average_view_percentage": 0.0,
           "dimension": "hook_type",
           "evidence_median_views": 2.0,
-          "mature_sample": 10,
+          "mature_sample": 11,
           "sample_size": 13,
           "value": "accusation"
         },
         {
-          "average_view_percentage": 11.5,
+          "average_view_percentage": 0.0,
           "dimension": "category",
           "evidence_median_views": 2.0,
-          "mature_sample": 34,
-          "sample_size": 44,
-          "value": "family"
+          "mature_sample": 29,
+          "sample_size": 38,
+          "value": "workplace"
         }
       ]
     },
     "data_freshness": {
-      "latest_realtime_snapshot": "2026-12-27T17:30:33Z",
+      "latest_realtime_snapshot": "2026-12-27T23:30:32Z",
       "videos_analyzed": 150
     },
     "distribution_signals": {
       "strong_publish_windows_sgt": [
         {
-          "evidence_median_views": 2.5,
+          "evidence_median_views": 2.0,
           "sample_size": 30,
           "window": "00-03"
         },
@@ -208,7 +208,7 @@
       ],
       "weak_publish_windows_sgt": [
         {
-          "evidence_median_views": 1.5,
+          "evidence_median_views": 1.0,
           "sample_size": 30,
           "window": "04-07"
         },
@@ -219,13 +219,13 @@
         }
       ]
     },
-    "generated_at": "2026-12-27T17:30:33Z",
+    "generated_at": "2026-12-27T23:30:32Z",
     "learning": {
       "analytics_weight": "normal",
       "checkpoint_samples": {
-        "24h": 147,
+        "24h": 146,
         "2h": 90,
-        "6h": 150,
+        "6h": 149,
         "72h": 138,
         "7d": 120
       },
