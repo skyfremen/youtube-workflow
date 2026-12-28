@@ -56,27 +56,27 @@
       ],
       "dominant_traffic_sources": [
         {
-          "engaged_view_rate_percentage": 13.15,
-          "engaged_views": 248,
-          "estimated_minutes_watched": 100,
+          "engaged_view_rate_percentage": 13.05,
+          "engaged_views": 241,
+          "estimated_minutes_watched": 99,
           "insightTrafficSourceType": "YT_SEARCH",
-          "view_share_percentage": 54.04,
-          "views": 1886
+          "view_share_percentage": 53.58,
+          "views": 1847
         },
         {
-          "engaged_view_rate_percentage": 23.92,
+          "engaged_view_rate_percentage": 23.99,
           "engaged_views": 338,
           "estimated_minutes_watched": 129,
           "insightTrafficSourceType": "SHORTS",
-          "view_share_percentage": 40.49,
-          "views": 1413
+          "view_share_percentage": 40.88,
+          "views": 1409
         },
         {
           "engaged_view_rate_percentage": 70.07,
           "engaged_views": 103,
           "estimated_minutes_watched": 26,
           "insightTrafficSourceType": "EXT_URL",
-          "view_share_percentage": 4.21,
+          "view_share_percentage": 4.26,
           "views": 147
         },
         {
@@ -84,7 +84,7 @@
           "engaged_views": 10,
           "estimated_minutes_watched": 5,
           "insightTrafficSourceType": "HASHTAGS",
-          "view_share_percentage": 0.66,
+          "view_share_percentage": 0.67,
           "views": 23
         },
         {
@@ -101,11 +101,11 @@
       "soft_evidence_only": true,
       "supported_patterns": [
         {
-          "average_view_percentage": 20.05,
+          "average_view_percentage": 18.21,
           "dimension": "category",
           "evidence_median_views": 5.0,
-          "mature_sample": 24,
-          "sample_size": 28,
+          "mature_sample": 23,
+          "sample_size": 27,
           "value": "wedding"
         },
         {
@@ -125,6 +125,14 @@
           "value": "confession"
         },
         {
+          "average_view_percentage": 11.57,
+          "dimension": "hook_type",
+          "evidence_median_views": 3.0,
+          "mature_sample": 36,
+          "sample_size": 45,
+          "value": "contradiction"
+        },
+        {
           "average_view_percentage": 9.17,
           "dimension": "hook_type",
           "evidence_median_views": 3.0,
@@ -133,29 +141,21 @@
           "value": "money_stakes"
         },
         {
-          "average_view_percentage": 11.68,
-          "dimension": "hook_type",
-          "evidence_median_views": 2.5,
-          "mature_sample": 37,
-          "sample_size": 46,
-          "value": "contradiction"
-        },
-        {
-          "average_view_percentage": 10.56,
+          "average_view_percentage": 10.13,
           "dimension": "trend_lane",
-          "evidence_median_views": 2.5,
-          "mature_sample": 113,
+          "evidence_median_views": 3.0,
+          "mature_sample": 112,
           "sample_size": 150,
           "value": "evergreen"
         }
       ],
       "weak_patterns": [
         {
-          "average_view_percentage": 9.17,
+          "average_view_percentage": 8.5,
           "dimension": "story_tone",
           "evidence_median_views": 2.0,
-          "mature_sample": 79,
-          "sample_size": 95,
+          "mature_sample": 78,
+          "sample_size": 94,
           "value": "natural"
         },
         {
@@ -163,7 +163,7 @@
           "dimension": "hook_type",
           "evidence_median_views": 2.0,
           "mature_sample": 20,
-          "sample_size": 30,
+          "sample_size": 31,
           "value": "discovery"
         },
         {
@@ -185,7 +185,7 @@
       ]
     },
     "data_freshness": {
-      "latest_realtime_snapshot": "2026-12-27T23:30:32Z",
+      "latest_realtime_snapshot": "2026-12-28T05:30:36Z",
       "videos_analyzed": 150
     },
     "distribution_signals": {
@@ -219,14 +219,14 @@
         }
       ]
     },
-    "generated_at": "2026-12-27T23:30:32Z",
+    "generated_at": "2026-12-28T05:30:36Z",
     "learning": {
       "analytics_weight": "normal",
       "checkpoint_samples": {
-        "24h": 146,
+        "24h": 147,
         "2h": 90,
         "6h": 149,
-        "72h": 138,
+        "72h": 137,
         "7d": 120
       },
       "minimum_pattern_sample": 12,
