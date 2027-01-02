@@ -86,11 +86,11 @@
         "value": "neutral"
       },
       {
-        "average_view_percentage": 21.05,
+        "average_view_percentage": 19.89,
         "dimension": "hook_type",
         "evidence_median_views": 4.0,
-        "mature_sample": 34,
-        "sample_size": 40,
+        "mature_sample": 33,
+        "sample_size": 39,
         "value": "confession"
       },
       {
@@ -106,7 +106,7 @@
         "dimension": "category",
         "evidence_median_views": 2.0,
         "mature_sample": 34,
-        "sample_size": 45,
+        "sample_size": 46,
         "value": "family"
       },
       {
@@ -114,7 +114,7 @@
         "dimension": "hook_type",
         "evidence_median_views": 2.0,
         "mature_sample": 12,
-        "sample_size": 14,
+        "sample_size": 15,
         "value": "accusation"
       }
     ],
@@ -129,32 +129,32 @@
       },
       {
         "average_view_percentage": 0.0,
-        "dimension": "story_tone",
-        "evidence_median_views": 0.5,
-        "mature_sample": 7,
-        "sample_size": 17,
-        "value": "conversational"
-      },
-      {
-        "average_view_percentage": 0.0,
         "dimension": "hook_type",
         "evidence_median_views": 1.0,
-        "mature_sample": 22,
+        "mature_sample": 23,
         "sample_size": 32,
         "value": "discovery"
       },
       {
-        "average_view_percentage": 3.6,
+        "average_view_percentage": 0.0,
         "dimension": "trend_lane",
         "evidence_median_views": 2.0,
-        "mature_sample": 114,
+        "mature_sample": 113,
         "sample_size": 150,
         "value": "evergreen"
+      },
+      {
+        "average_view_percentage": 0.0,
+        "dimension": "story_tone",
+        "evidence_median_views": 2.0,
+        "mature_sample": 57,
+        "sample_size": 67,
+        "value": "natural"
       }
     ]
   },
   "data_freshness": {
-    "latest_realtime_snapshot": "2027-01-02T05:30:29Z",
+    "latest_realtime_snapshot": "2027-01-02T11:30:30Z",
     "videos_analyzed": 150
   },
   "distribution_signals": {
@@ -170,29 +170,29 @@
         "window": "04-07"
       },
       {
-        "evidence_median_views": 2.0,
+        "evidence_median_views": 1.5,
         "sample_size": 60,
         "window": "12-15"
       }
     ],
     "weak_publish_windows_sgt": [
       {
-        "evidence_median_views": 1.5,
+        "evidence_median_views": 1.0,
         "sample_size": 30,
         "window": "16-19"
       },
       {
-        "evidence_median_views": 2.0,
+        "evidence_median_views": 1.5,
         "sample_size": 60,
         "window": "12-15"
       }
     ]
   },
-  "generated_at": "2027-01-02T05:30:29Z",
+  "generated_at": "2027-01-02T11:30:30Z",
   "learning": {
     "analytics_weight": "normal",
     "checkpoint_samples": {
-      "24h": 147,
+      "24h": 145,
       "2h": 90,
       "6h": 149,
       "72h": 137,
